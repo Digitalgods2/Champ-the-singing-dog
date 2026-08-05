@@ -221,7 +221,7 @@ def s_jet_empty():
                     lowpass(osc(0, 0.07, "noise"), 700) * decay(0.07, 24) * 0.4))
 
 
-def s_gorgonzola():
+def s_cheddar():
     """Pickup fanfare -- darker and punchier than the other rare cheeses."""
     ns = [hz(58), hz(65), hz(70), hz(77)]
     parts = [mix(note(f, 0.10, "saw", 8, 0.55), note(f * 2, 0.10, "square", 10, 0.3))
@@ -447,7 +447,7 @@ SOUNDS: Dict[str, Callable[[], np.ndarray]] = {
     "bark": s_bark, "sniff": s_sniff, "jump": s_jump, "land": s_land,
     "dig": s_dig, "slide": s_slide, "splash": s_splash,
     "gas": s_gas, "gas_ready": s_gas_ready, "gas_upgrade": s_gas_upgrade,
-    "jet": s_jet, "jet_empty": s_jet_empty, "gorgonzola": s_gorgonzola,
+    "jet": s_jet, "jet_empty": s_jet_empty, "cheddar": s_cheddar,
     "chatter_a": s_chatter_a, "chatter_b": s_chatter_b,
     "acorn_bounce": s_acorn_bounce, "squirrel_defeat": s_squirrel_defeat,
     "steal_warning": s_steal_warning, "danger": s_danger,
@@ -506,7 +506,17 @@ def main() -> None:
         total += size
     with open(os.path.join(OUT_DIR, "manifest.json"), "w", encoding="utf-8") as f:
         json.dump(manifest, f, indent=1, sort_keys=True)
-    print(f"wrote {len(SOUNDS)} sounds, {total / 1024:.0f} KB total")
+
+    # Drop WAVs that no longer belong to any sound. Renaming a sound leaves the
+    # old file behind otherwise, and it is invisible: the game ignores it, but
+    # the file:// bundle and the packaged app both still carry it.
+    stale = [f for f in os.listdir(OUT_DIR)
+             if f.endswith(".wav") and f[:-4] not in SOUNDS]
+    for f in stale:
+        os.remove(os.path.join(OUT_DIR, f))
+
+    print(f"wrote {len(SOUNDS)} sounds, {total / 1024:.0f} KB total"
+          + (f", removed {len(stale)} stale: {', '.join(stale)}" if stale else ""))
 
 
 if __name__ == "__main__":

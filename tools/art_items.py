@@ -31,7 +31,7 @@ CHEESE_TYPES: Dict[str, Dict] = {
     "wheel":   {"points": 500,  "size": 96,  "glow": "#FFB020"},
     "singing": {"points": 1000, "size": 104, "glow": "#5CE8FF"},
     "golden":  {"points": 2500, "size": 104, "glow": "#FFE066"},
-    "gorgonzola": {"points": 1500, "size": 104, "glow": "#FF4A5A"},
+    "cheddar": {"points": 1500, "size": 104, "glow": "#FF4A5A"},
     "moon":    {"points": 5000, "size": 160, "glow": "#CFE8FF"},
     "fake":    {"points": 0,    "size": 72,  "glow": "#B4C832"},
 }
@@ -133,7 +133,7 @@ def draw_cheese(kind: str, phase: int = 0) -> Canvas:
                     (sx + 2.5, sy + 2.5), (sx, sy + 7), (sx - 2.5, sy + 2.5),
                     (sx - 7, sy), (sx - 2.5, sy - 2.5)], "#FFFFFF", None, 0)
 
-    elif kind == "gorgonzola":
+    elif kind == "cheddar":
         c.glow(ellipse_pts(cx, cy, 40, 36), spec["glow"], 18, 0.8 * puls)
         # a chunky wedge with a visible cut face, not a flat card
         face = [(cx - 34, cy + 20), (cx - 28, cy - 20), (cx + 30, cy - 14),

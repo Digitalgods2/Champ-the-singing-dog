@@ -17,8 +17,8 @@ CH.singing = (function () {
     wheel:   [0, 2, 4, 2],
     singing: [4, 2, 0, 2, 4, 5],
     golden:  [0, 4, 7, 4, 0, 4, 7],
-    // gorgonzola gets a lower, punchier line to match its darker artwork
-    gorgonzola: [7, 5, 2, 0, 2, 5],
+    // cheddar gets a lower, punchier line -- it is the fuel cheese, not a treat
+    cheddar: [7, 5, 2, 0, 2, 5],
     moon:    [0, 2, 4, 5, 7, 5, 4, 7]
   };
 

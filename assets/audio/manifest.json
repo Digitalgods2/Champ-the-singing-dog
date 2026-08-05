@@ -27,6 +27,10 @@
   "file": "audio/chatter_b.wav",
   "seconds": 0.178
  },
+ "cheddar": {
+  "file": "audio/cheddar.wav",
+  "seconds": 0.85
+ },
  "cheese_0": {
   "file": "audio/cheese_0.wav",
   "seconds": 0.13
@@ -110,10 +114,6 @@
  "gas_upgrade": {
   "file": "audio/gas_upgrade.wav",
   "seconds": 0.35
- },
- "gorgonzola": {
-  "file": "audio/gorgonzola.wav",
-  "seconds": 0.85
  },
  "highscore": {
   "file": "audio/highscore.wav",

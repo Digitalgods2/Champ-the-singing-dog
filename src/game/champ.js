@@ -51,7 +51,7 @@ CH.Champ = (function () {
     this.gasCooldown = 0;
     this.gasType = 'green';
     this.gasCharges = 1;
-    this.jetCharges = 0;        // fuelled by red gorgonzola
+    this.jetCharges = 0;        // fuelled by red cheddar
     this.fromJump = false;      // gates the variable-jump-height cut
     this.jetCooldown = 0;
     this.invuln = 0;
@@ -112,11 +112,11 @@ CH.Champ = (function () {
     if (this.distracted <= 0) this.distracted = 0.45;
   };
 
-  /** Red gorgonzola tops up the jet tank. */
+  /** Red cheddar tops up the jet tank. */
   Champ.prototype.giveJet = function (charges) {
     this.jetCharges = Math.min(9, this.jetCharges + (charges || 3));
     this.jetCooldown = 0;
-    CH.audio.play('gorgonzola');
+    CH.audio.play('cheddar');
   };
 
   Champ.prototype.giveGas = function (type, charges) {
@@ -387,7 +387,7 @@ CH.Champ = (function () {
     this.world.spawnJet(p.x, p.y, angle, this.superSniffer > 0);
 
     // Recoil is always opposite the stream. Fired downward it becomes a
-    // rocket jump, which is the main reason to go hunting for gorgonzola.
+    // rocket jump, which is the main reason to go hunting for cheddar.
     if (down) {
       this.vy = JET_ROCKET_Y;
       this.vx *= 0.6;

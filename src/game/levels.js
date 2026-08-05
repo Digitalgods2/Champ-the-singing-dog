@@ -73,7 +73,7 @@ CH.levels = (function () {
         { t: 'wedge', col: 6, row: 2 }, { t: 'wedge', col: 9, row: 2 },
         { t: 'wheel', col: 18, row: 8 },
         { t: 'singing', col: 5, row: 0 },
-        { t: 'gorgonzola', col: 9, row: 0 }
+        { t: 'cheddar', col: 9, row: 0 }
       ],
       squirrels: [
         { t: 'sneaky', col: 12, row: 8 },
@@ -148,7 +148,7 @@ CH.levels = (function () {
         { t: 'wedge', col: 5, row: 2 }, { t: 'wedge', col: 9, row: 2 },
         { t: 'wheel', col: 15, row: 2 },
         { t: 'singing', col: 3, row: 5 },
-        { t: 'gorgonzola', col: 8, row: 1 }
+        { t: 'cheddar', col: 8, row: 1 }
       ],
       squirrels: [
         { t: 'foreman', col: 14, row: 2 },
@@ -225,7 +225,7 @@ CH.levels = (function () {
         { t: 'wedge', col: 8, row: 2 }, { t: 'wedge', col: 16, row: 2 },
         { t: 'wheel', col: 10, row: 8, hidden: true },
         { t: 'golden', col: 12, row: 8 },
-        { t: 'gorgonzola', col: 6, row: 2 }
+        { t: 'cheddar', col: 6, row: 2 }
       ],
       squirrels: [
         { t: 'tunnel', col: 8, row: 2, holes: [[5, 3], [17, 3], [2, 6], [17, 6]] },
@@ -261,7 +261,7 @@ CH.levels = (function () {
         { t: 'wedge', col: 6, row: 2 }, { t: 'wedge', col: 13, row: 2 },
         { t: 'wheel', col: 18, row: 8 },
         { t: 'singing', col: 3, row: 2 },
-        { t: 'gorgonzola', col: 9, row: 5 }
+        { t: 'cheddar', col: 9, row: 5 }
       ],
       squirrels: [
         { t: 'foreman', col: 12, row: 2 },
@@ -300,7 +300,7 @@ CH.levels = (function () {
         { t: 'cube', col: 3, row: 5 }, { t: 'cube', col: 16, row: 5 },
         { t: 'wedge', col: 9, row: 2 }, { t: 'wedge', col: 11, row: 2 },
         { t: 'wheel', col: 4, row: 2 },
-        { t: 'gorgonzola', col: 16, row: 2 },
+        { t: 'cheddar', col: 16, row: 2 },
         { t: 'moon', col: 9.5, row: 1, vaulted: true }
       ],
       squirrels: [

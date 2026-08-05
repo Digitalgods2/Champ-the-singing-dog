@@ -523,7 +523,7 @@ CH.Game = (function () {
       ['DOWN + SPACE', 'Drop through a platform'],
       ['Z', 'Gas cloud  -  fires BEHIND you'],
       ['J', 'AUTO-AIM gas  -  turns to face the enemy'],
-      ['V  or  L', 'JET BLAST  -  needs red gorgonzola'],
+      ['V  or  L', 'JET BLAST  -  needs red cheddar'],
       ['X  or  K', 'Sniff / bark, tap song beats'],
       ['DOWN + X', 'Dig for buried cheese']
     ];
@@ -564,7 +564,7 @@ CH.Game = (function () {
 
     // --- jet blast callout -------------------------------------------------
     R.roundRect(400, 680, 1120, 128, 16, 'rgba(255,74,90,0.12)', '#FF4A5A', 3);
-    R.text('RED GORGONZOLA  =  3 JET BLASTS', 440, 714, {
+    R.text('RED CHEDDAR  =  3 JET BLASTS', 440, 714, {
       size: 26, color: '#FF9C3A', glow: '#FF4A5A', track: 2
     });
     R.text('Pierces every squirrel in its path and kicks Champ the other way.', 440, 752, {

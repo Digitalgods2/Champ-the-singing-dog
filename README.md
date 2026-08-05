@@ -138,7 +138,7 @@ character art does.
 | Down + Space | Drop through a one-way platform |
 | Z | Pass a gas cloud (fires *behind* you) |
 | **J** | **Auto-aim gas** — turns Champ around so the cloud lands in the nearest enemy's face |
-| **V or L** | **Jet blast** — needs red gorgonzola |
+| **V or L** | **Jet blast** — needs red cheddar |
 | **Down + V** | **Rocket jump** — fire straight down and launch |
 | X or K | Sniff / bark — reveals fake cheese and lying signs, breaks distractions. Also taps the beat during songs. |
 | Down + X | Dig for buried cheese |
@@ -174,7 +174,7 @@ been *resolved* — collected, stolen away, or destroyed.
 | Wheel | 500 | Nerve pip, **yellow** gas ×3, triggers a song |
 | Singing cheese | 1,000 | Nerve pip, **blue** gas ×3, longer song |
 | Golden cheese | 2,500 | **Super Sniffer Mode**, **rainbow** gas ×2, big song |
-| **Red gorgonzola** | **1,500** | **3 jet blasts** — the fuel for the jet |
+| **Red cheddar** | **1,500** | **3 jet blasts** — the fuel for the jet |
 | Legendary moon cheese | 5,000 | End of Stage 8 |
 | Fake cheese | −100 | Not cheese. Bark to expose it first. |
 
@@ -223,7 +223,7 @@ Gas clouds never affect turtles or llamas.
 
 ### Jet blast
 
-Red gorgonzola fuels a second, far stronger weapon. Press **V** and Champ fires
+Red cheddar fuels a second, far stronger weapon. Press **V** and Champ fires
 a concentrated stream about five tiles long that **pierces** everything in its
 path and defeats it outright — no dose to build up, no survivors — and blows
 acorns out of the air. Against the boss it counts double.
@@ -231,7 +231,7 @@ acorns out of the air. Against the boss it counts double.
 The recoil is the real prize. Firing backward kicks Champ forward at 980px/s,
 faster than he can run. Hold **Down + V** to fire straight at the floor and
 **rocket jump** roughly 3.7 tiles — half again a normal jump — which is how you
-reach cheese that is otherwise unreachable, and why hunting for gorgonzola is
+reach cheese that is otherwise unreachable, and why hunting for cheddar is
 worth the detour.
 
 Three charges per pickup, a 2s cooldown, and no fuel means no jet. The HUD shows

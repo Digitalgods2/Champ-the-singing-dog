@@ -153,8 +153,26 @@ function smokeTest(win) {
     try {
       if (!window.CH || !CH.game || !CH.assets.meta()) return null;
       const m = CH.assets.meta();
+
+      // Every cheese placed in a stage must resolve to a real animation and a
+      // real atlas frame. Renaming a cheese type touches the level data, the
+      // Python art source and the generated manifest independently, so this is
+      // where a half-finished rename shows up instead of as an invisible sprite
+      // three stages in.
+      const badCheese = [];
+      CH.levels.STAGES.forEach(function (st, i) {
+        (st.cheese || []).forEach(function (c) {
+          const a = CH.assets.anims('cheese')[c.t];
+          if (!a || !a.frames || !a.frames.length || !CH.assets.frame(a.frames[0])) {
+            badCheese.push('stage' + (i + 1) + ':' + c.t);
+          }
+        });
+      });
+
       return {
         state: CH.game.state,
+        badCheese: badCheese,
+        cheeseTypes: Object.keys(CH.assets.anims('cheese')).length,
         sheets: Object.keys(m.sheets).length,
         backgrounds: (m.backgrounds || []).length,
         usedBase64Bundle: CH.assets.bundled,
@@ -179,12 +197,14 @@ function smokeTest(win) {
       setTimeout(function () {
         win.webContents.executeJavaScript(PROBE, true).then(function (final) {
           console.log('SMOKE ' + JSON.stringify({
-            ok: !!(final && !final.error),
+            ok: !!(final && !final.error &&
+                   final.badCheese && final.badCheese.length === 0),
             bootMs: waited,
             report: final,
             errors: errors.slice(0, 10)
           }));
-          app.exit(final && !final.error ? 0 : 1);
+          app.exit(final && !final.error &&
+                   final.badCheese && final.badCheese.length === 0 ? 0 : 1);
         });
       }, 15000);
     }).catch(function (e) {

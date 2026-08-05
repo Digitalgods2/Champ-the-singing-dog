@@ -19,7 +19,7 @@ CH.Cheese = (function () {
     wheel:   { refill: 1, gas: 'yellow', charges: 3, sing: true },
     singing: { refill: 1, gas: 'blue', charges: 3, sing: true },
     golden:  { refill: 2, gas: 'rainbow', charges: 2, superSniffer: 14, sing: true },
-    gorgonzola: { refill: 1, jet: 3, sing: true },
+    cheddar: { refill: 1, jet: 3, sing: true },
     moon:    { refill: 3, sing: true, stageEnd: true },
     fake:    { fake: true }
   };

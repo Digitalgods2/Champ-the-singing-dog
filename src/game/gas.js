@@ -6,7 +6,7 @@
  *          it are stunned immediately and accumulate "dose"; enough dose
  *          defeats them. A glancing hit only stuns, so aiming matters.
  *
- *   JET    Fuelled by red gorgonzola. A focused stream fires backward roughly
+ *   JET    Fuelled by red cheddar. A focused stream fires backward roughly
  *          five tiles, pierces everything in its path and defeats it outright,
  *          and kicks Champ forward hard enough to use as a movement tool.
  *          Limited charges and a long cooldown keep it a treat, not a crutch.

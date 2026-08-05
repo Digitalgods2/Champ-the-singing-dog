@@ -189,6 +189,18 @@
    }
   },
   "cheese": {
+   "cheddar": {
+    "fps": 6,
+    "frames": [
+     "cheese_cheddar_0",
+     "cheese_cheddar_1",
+     "cheese_cheddar_2",
+     "cheese_cheddar_3"
+    ],
+    "loop": true,
+    "points": 1500,
+    "size": 104
+   },
    "crumb": {
     "fps": 6,
     "frames": [
@@ -235,18 +247,6 @@
     ],
     "loop": true,
     "points": 2500,
-    "size": 104
-   },
-   "gorgonzola": {
-    "fps": 6,
-    "frames": [
-     "cheese_gorgonzola_0",
-     "cheese_gorgonzola_1",
-     "cheese_gorgonzola_2",
-     "cheese_gorgonzola_3"
-    ],
-    "loop": true,
-    "points": 1500,
     "size": 104
    },
    "moon": {
@@ -2476,6 +2476,30 @@
   },
   "items": {
    "frames": {
+    "cheese_cheddar_0": {
+     "h": 104,
+     "w": 104,
+     "x": 1938,
+     "y": 2
+    },
+    "cheese_cheddar_1": {
+     "h": 104,
+     "w": 104,
+     "x": 2044,
+     "y": 2
+    },
+    "cheese_cheddar_2": {
+     "h": 104,
+     "w": 104,
+     "x": 2150,
+     "y": 2
+    },
+    "cheese_cheddar_3": {
+     "h": 104,
+     "w": 104,
+     "x": 2256,
+     "y": 2
+    },
     "cheese_crumb_0": {
      "h": 40,
      "w": 40,
@@ -2570,30 +2594,6 @@
      "h": 104,
      "w": 104,
      "x": 1832,
-     "y": 2
-    },
-    "cheese_gorgonzola_0": {
-     "h": 104,
-     "w": 104,
-     "x": 1938,
-     "y": 2
-    },
-    "cheese_gorgonzola_1": {
-     "h": 104,
-     "w": 104,
-     "x": 2044,
-     "y": 2
-    },
-    "cheese_gorgonzola_2": {
-     "h": 104,
-     "w": 104,
-     "x": 2150,
-     "y": 2
-    },
-    "cheese_gorgonzola_3": {
-     "h": 104,
-     "w": 104,
-     "x": 2256,
      "y": 2
     },
     "cheese_moon_0": {
@@ -3263,5 +3263,5 @@
    100
   ]
  },
- "version": 1785845223
+ "version": 1785916855
 }
