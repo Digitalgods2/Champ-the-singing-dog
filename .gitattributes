@@ -1,0 +1,13 @@
+# Normalise line endings so the Linux/macOS CI runners see the same files
+# Windows does. Without this the checked-out sources differ by platform.
+* text=auto eol=lf
+
+# Generated art and audio -- never diff or convert these.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.icns binary
+*.wav binary
+*.mp3 binary
+*.ogg binary

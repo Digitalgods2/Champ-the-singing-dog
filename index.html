@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHAMP: THE SINGING DOG</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="cabinet">
+    <div id="screen-wrap">
+      <canvas id="screen" width="1920" height="1080"></canvas>
+    </div>
+  </div>
+  <p id="hint">
+    ENTER start / pause &middot; ARROWS or WASD move &middot; SPACE jump &middot;
+    Z gas &middot; J auto-aim gas &middot; V jet &middot; X sniff &amp; bark &middot; M mute &middot; C insert coin
+  </p>
+
+  <script>
+    /* Chrome blocks fetch() over file://, so when the page is opened by
+       double-clicking we pull in the pre-baked data-URI bundle instead. Over
+       http the loader reads the real files in assets/ and this is skipped. */
+    if (location.protocol === 'file:') {
+      document.write('<script src="assets\/bundle.js"><\/script>');
+    }
+  </script>
+
+  <!-- core -->
+  <script src="src/core/util.js?v=1785914531"></script>
+  <script src="src/core/storage.js?v=1785914531"></script>
+  <script src="src/core/input.js?v=1785914531"></script>
+  <script src="src/core/assets.js?v=1785914531"></script>
+  <script src="src/core/audio.js?v=1785914531"></script>
+  <script src="src/core/render.js?v=1785914531"></script>
+
+  <!-- game -->
+  <script src="src/game/tiles.js?v=1785914531"></script>
+  <script src="src/game/physics.js?v=1785914531"></script>
+  <script src="src/game/levels.js?v=1785914531"></script>
+  <script src="src/game/scoring.js?v=1785914531"></script>
+  <script src="src/game/cheese.js?v=1785914531"></script>
+  <script src="src/game/gas.js?v=1785914531"></script>
+  <script src="src/game/props.js?v=1785914531"></script>
+  <script src="src/game/champ.js?v=1785914531"></script>
+  <script src="src/game/squirrels.js?v=1785914531"></script>
+  <script src="src/game/friends.js?v=1785914531"></script>
+  <script src="src/game/boss.js?v=1785914531"></script>
+  <script src="src/game/singing.js?v=1785914531"></script>
+  <script src="src/game/world.js?v=1785914531"></script>
+  <script src="src/game/hud.js?v=1785914531"></script>
+  <script src="src/game/audioui.js?v=1785914531"></script>
+  <script src="src/game/bot.js?v=1785914531"></script>
+  <script src="src/game/debug.js?v=1785914531"></script>
+  <script src="src/game/states.js?v=1785914531"></script>
+
+  <script src="src/main.js?v=1785914531"></script>
+</body>
+</html>

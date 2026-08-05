@@ -1,0 +1,104 @@
+# Desktop builds for CHAMP: THE SINGING DOG.
+#
+# The macOS .dmg is the reason this exists: electron-builder cannot produce one
+# from Windows, so it has to be built on a macOS runner. The Windows job rides
+# along so a tagged release carries both platforms.
+#
+# Run it two ways:
+#   - Actions tab -> "desktop builds" -> Run workflow   (artifacts only)
+#   - git tag v1.0.0 && git push --tags                 (artifacts + a release)
+name: desktop builds
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+# Only the release job writes anything back to the repository.
+permissions:
+  contents: read
+
+jobs:
+  macos:
+    name: macOS (.dmg)
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci
+
+      # Unsigned build. CSC_IDENTITY_AUTO_DISCOVERY stops electron-builder
+      # hunting for a Developer ID certificate that is not there and failing;
+      # `identity: null` in package.json still ad-hoc signs the binary, which
+      # Apple Silicon requires before it will run an app at all.
+      - name: Build universal dmg
+        run: npm run dist:mac
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: false
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: champ-macos
+          path: dist/*.dmg
+          if-no-files-found: error
+          retention-days: 30
+
+  windows:
+    name: Windows (.exe)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build installer and portable
+        run: npm run dist:win
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: champ-windows
+          path: dist/*.exe
+          if-no-files-found: error
+          retention-days: 30
+
+  release:
+    name: Publish release
+    needs: [macos, windows]
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write          # needed to create the release
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+
+      - name: Create draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        # Draft, not published: nothing goes public until you press the button
+        # in the Releases tab and can confirm the builds actually run.
+        run: |
+          gh release create "${GITHUB_REF_NAME}" \
+            --repo "${GITHUB_REPOSITORY}" \
+            --title "CHAMP ${GITHUB_REF_NAME}" \
+            --draft \
+            --notes "Unsigned desktop builds.
+
+          **Windows** — SmartScreen will warn on first run: More info → Run anyway.
+
+          **macOS** — the app is unsigned and not notarised, so Gatekeeper blocks it.
+          After dragging it to Applications, run once:
+          \`xattr -dr com.apple.quarantine /Applications/CHAMP*.app\`" \
+            artifacts/champ-macos/* artifacts/champ-windows/*

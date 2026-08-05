@@ -1,0 +1,3267 @@
+{
+ "anims": {
+  "boss": {
+   "confused": {
+    "fps": 8,
+    "frames": [
+     "boss_confused_0",
+     "boss_confused_1"
+    ],
+    "loop": true
+   },
+   "idle": {
+    "fps": 4,
+    "frames": [
+     "boss_idle_0",
+     "boss_idle_1",
+     "boss_idle_2"
+    ],
+    "loop": true
+   }
+  },
+  "champ": {
+   "bark": {
+    "fps": 12,
+    "frames": [
+     "champ_bark_0",
+     "champ_bark_1",
+     "champ_bark_2",
+     "champ_bark_3"
+    ],
+    "loop": false
+   },
+   "carry": {
+    "fps": 8,
+    "frames": [
+     "champ_carry_0",
+     "champ_carry_1",
+     "champ_carry_2",
+     "champ_carry_3"
+    ],
+    "loop": true
+   },
+   "celebrate": {
+    "fps": 9,
+    "frames": [
+     "champ_celebrate_0",
+     "champ_celebrate_1",
+     "champ_celebrate_2",
+     "champ_celebrate_3"
+    ],
+    "loop": true
+   },
+   "climb": {
+    "fps": 8,
+    "frames": [
+     "champ_climb_0",
+     "champ_climb_1",
+     "champ_climb_2",
+     "champ_climb_3"
+    ],
+    "loop": true
+   },
+   "dig": {
+    "fps": 10,
+    "frames": [
+     "champ_dig_0",
+     "champ_dig_1",
+     "champ_dig_2"
+    ],
+    "loop": true
+   },
+   "distracted": {
+    "fps": 7,
+    "frames": [
+     "champ_distracted_0",
+     "champ_distracted_1",
+     "champ_distracted_2"
+    ],
+    "loop": true
+   },
+   "dizzy": {
+    "fps": 8,
+    "frames": [
+     "champ_dizzy_0",
+     "champ_dizzy_1",
+     "champ_dizzy_2"
+    ],
+    "loop": true
+   },
+   "eat": {
+    "fps": 7,
+    "frames": [
+     "champ_eat_0",
+     "champ_eat_1",
+     "champ_eat_2",
+     "champ_eat_3"
+    ],
+    "loop": false
+   },
+   "gas": {
+    "fps": 12,
+    "frames": [
+     "champ_gas_0",
+     "champ_gas_1",
+     "champ_gas_2",
+     "champ_gas_3"
+    ],
+    "loop": false
+   },
+   "hurt": {
+    "fps": 6,
+    "frames": [
+     "champ_hurt_0",
+     "champ_hurt_1"
+    ],
+    "loop": false
+   },
+   "idle": {
+    "fps": 5,
+    "frames": [
+     "champ_idle_0",
+     "champ_idle_1",
+     "champ_idle_2",
+     "champ_idle_3",
+     "champ_idle_4",
+     "champ_idle_5"
+    ],
+    "loop": true
+   },
+   "jump": {
+    "fps": 10,
+    "frames": [
+     "champ_jump_0",
+     "champ_jump_1",
+     "champ_jump_2",
+     "champ_jump_3"
+    ],
+    "loop": false
+   },
+   "run": {
+    "fps": 14,
+    "frames": [
+     "champ_run_0",
+     "champ_run_1",
+     "champ_run_2",
+     "champ_run_3",
+     "champ_run_4",
+     "champ_run_5"
+    ],
+    "loop": true
+   },
+   "sing": {
+    "fps": 6,
+    "frames": [
+     "champ_sing_0",
+     "champ_sing_1",
+     "champ_sing_2",
+     "champ_sing_3"
+    ],
+    "loop": true
+   },
+   "slide": {
+    "fps": 8,
+    "frames": [
+     "champ_slide_0",
+     "champ_slide_1"
+    ],
+    "loop": true
+   },
+   "sniff": {
+    "fps": 7,
+    "frames": [
+     "champ_sniff_0",
+     "champ_sniff_1",
+     "champ_sniff_2",
+     "champ_sniff_3"
+    ],
+    "loop": true
+   },
+   "walk": {
+    "fps": 8,
+    "frames": [
+     "champ_walk_0",
+     "champ_walk_1",
+     "champ_walk_2",
+     "champ_walk_3"
+    ],
+    "loop": true
+   }
+  },
+  "cheese": {
+   "crumb": {
+    "fps": 6,
+    "frames": [
+     "cheese_crumb_0",
+     "cheese_crumb_1",
+     "cheese_crumb_2",
+     "cheese_crumb_3"
+    ],
+    "loop": true,
+    "points": 10,
+    "size": 40
+   },
+   "cube": {
+    "fps": 6,
+    "frames": [
+     "cheese_cube_0",
+     "cheese_cube_1",
+     "cheese_cube_2",
+     "cheese_cube_3"
+    ],
+    "loop": true,
+    "points": 50,
+    "size": 56
+   },
+   "fake": {
+    "fps": 6,
+    "frames": [
+     "cheese_fake_0",
+     "cheese_fake_1",
+     "cheese_fake_2",
+     "cheese_fake_3"
+    ],
+    "loop": true,
+    "points": 0,
+    "size": 72
+   },
+   "golden": {
+    "fps": 6,
+    "frames": [
+     "cheese_golden_0",
+     "cheese_golden_1",
+     "cheese_golden_2",
+     "cheese_golden_3"
+    ],
+    "loop": true,
+    "points": 2500,
+    "size": 104
+   },
+   "gorgonzola": {
+    "fps": 6,
+    "frames": [
+     "cheese_gorgonzola_0",
+     "cheese_gorgonzola_1",
+     "cheese_gorgonzola_2",
+     "cheese_gorgonzola_3"
+    ],
+    "loop": true,
+    "points": 1500,
+    "size": 104
+   },
+   "moon": {
+    "fps": 6,
+    "frames": [
+     "cheese_moon_0",
+     "cheese_moon_1",
+     "cheese_moon_2",
+     "cheese_moon_3"
+    ],
+    "loop": true,
+    "points": 5000,
+    "size": 160
+   },
+   "singing": {
+    "fps": 6,
+    "frames": [
+     "cheese_singing_0",
+     "cheese_singing_1",
+     "cheese_singing_2",
+     "cheese_singing_3"
+    ],
+    "loop": true,
+    "points": 1000,
+    "size": 104
+   },
+   "wedge": {
+    "fps": 6,
+    "frames": [
+     "cheese_wedge_0",
+     "cheese_wedge_1",
+     "cheese_wedge_2",
+     "cheese_wedge_3"
+    ],
+    "loop": true,
+    "points": 100,
+    "size": 72
+   },
+   "wheel": {
+    "fps": 6,
+    "frames": [
+     "cheese_wheel_0",
+     "cheese_wheel_1",
+     "cheese_wheel_2",
+     "cheese_wheel_3"
+    ],
+    "loop": true,
+    "points": 500,
+    "size": 96
+   }
+  },
+  "gas": {
+   "blue": {
+    "fps": 12,
+    "frames": [
+     "gas_blue_0",
+     "gas_blue_1",
+     "gas_blue_2",
+     "gas_blue_3",
+     "gas_blue_4"
+    ],
+    "loop": false
+   },
+   "green": {
+    "fps": 12,
+    "frames": [
+     "gas_green_0",
+     "gas_green_1",
+     "gas_green_2",
+     "gas_green_3",
+     "gas_green_4"
+    ],
+    "loop": false
+   },
+   "jet": {
+    "cell": [
+     520,
+     190
+    ],
+    "fps": 16,
+    "frames": [
+     "gas_jet_0",
+     "gas_jet_1",
+     "gas_jet_2",
+     "gas_jet_3"
+    ],
+    "loop": true
+   },
+   "purple": {
+    "fps": 12,
+    "frames": [
+     "gas_purple_0",
+     "gas_purple_1",
+     "gas_purple_2",
+     "gas_purple_3",
+     "gas_purple_4"
+    ],
+    "loop": false
+   },
+   "rainbow": {
+    "fps": 12,
+    "frames": [
+     "gas_rainbow_0",
+     "gas_rainbow_1",
+     "gas_rainbow_2",
+     "gas_rainbow_3",
+     "gas_rainbow_4"
+    ],
+    "loop": false
+   },
+   "yellow": {
+    "fps": 12,
+    "frames": [
+     "gas_yellow_0",
+     "gas_yellow_1",
+     "gas_yellow_2",
+     "gas_yellow_3",
+     "gas_yellow_4"
+    ],
+    "loop": false
+   }
+  },
+  "llama": {
+   "bridge": {
+    "fps": 2,
+    "frames": [
+     "llama_bridge_0"
+    ],
+    "loop": false
+   },
+   "idle": {
+    "fps": 3,
+    "frames": [
+     "llama_idle_0",
+     "llama_idle_1"
+    ],
+    "loop": true
+   },
+   "point": {
+    "fps": 4,
+    "frames": [
+     "llama_point_0",
+     "llama_point_1"
+    ],
+    "loop": true
+   },
+   "spit": {
+    "fps": 8,
+    "frames": [
+     "llama_spit_0",
+     "llama_spit_1"
+    ],
+    "loop": false
+   }
+  },
+  "squirrels": {
+   "decoy": {
+    "anims": {
+     "carry": {
+      "fps": 9,
+      "frames": [
+       "sq_decoy_carry_0",
+       "sq_decoy_carry_1"
+      ],
+      "loop": true
+     },
+     "idle": {
+      "fps": 4,
+      "frames": [
+       "sq_decoy_idle_0",
+       "sq_decoy_idle_1"
+      ],
+      "loop": true
+     },
+     "jump": {
+      "fps": 8,
+      "frames": [
+       "sq_decoy_jump_0",
+       "sq_decoy_jump_1"
+      ],
+      "loop": false
+     },
+     "look": {
+      "fps": 5,
+      "frames": [
+       "sq_decoy_look_0",
+       "sq_decoy_look_1"
+      ],
+      "loop": true
+     },
+     "run": {
+      "fps": 14,
+      "frames": [
+       "sq_decoy_run_0",
+       "sq_decoy_run_1",
+       "sq_decoy_run_2",
+       "sq_decoy_run_3"
+      ],
+      "loop": true
+     },
+     "statue": {
+      "fps": 2,
+      "frames": [
+       "sq_decoy_statue_0"
+      ],
+      "loop": true
+     },
+     "stun": {
+      "fps": 8,
+      "frames": [
+       "sq_decoy_stun_0",
+       "sq_decoy_stun_1"
+      ],
+      "loop": true
+     },
+     "taunt": {
+      "fps": 6,
+      "frames": [
+       "sq_decoy_taunt_0",
+       "sq_decoy_taunt_1"
+      ],
+      "loop": true
+     },
+     "throw": {
+      "fps": 10,
+      "frames": [
+       "sq_decoy_throw_0",
+       "sq_decoy_throw_1",
+       "sq_decoy_throw_2"
+      ],
+      "loop": false
+     }
+    },
+    "score": 200
+   },
+   "foreman": {
+    "anims": {
+     "carry": {
+      "fps": 9,
+      "frames": [
+       "sq_foreman_carry_0",
+       "sq_foreman_carry_1"
+      ],
+      "loop": true
+     },
+     "idle": {
+      "fps": 4,
+      "frames": [
+       "sq_foreman_idle_0",
+       "sq_foreman_idle_1"
+      ],
+      "loop": true
+     },
+     "jump": {
+      "fps": 8,
+      "frames": [
+       "sq_foreman_jump_0",
+       "sq_foreman_jump_1"
+      ],
+      "loop": false
+     },
+     "look": {
+      "fps": 5,
+      "frames": [
+       "sq_foreman_look_0",
+       "sq_foreman_look_1"
+      ],
+      "loop": true
+     },
+     "run": {
+      "fps": 14,
+      "frames": [
+       "sq_foreman_run_0",
+       "sq_foreman_run_1",
+       "sq_foreman_run_2",
+       "sq_foreman_run_3"
+      ],
+      "loop": true
+     },
+     "statue": {
+      "fps": 2,
+      "frames": [
+       "sq_foreman_statue_0"
+      ],
+      "loop": true
+     },
+     "stun": {
+      "fps": 8,
+      "frames": [
+       "sq_foreman_stun_0",
+       "sq_foreman_stun_1"
+      ],
+      "loop": true
+     },
+     "taunt": {
+      "fps": 6,
+      "frames": [
+       "sq_foreman_taunt_0",
+       "sq_foreman_taunt_1"
+      ],
+      "loop": true
+     },
+     "throw": {
+      "fps": 10,
+      "frames": [
+       "sq_foreman_throw_0",
+       "sq_foreman_throw_1",
+       "sq_foreman_throw_2"
+      ],
+      "loop": false
+     }
+    },
+    "score": 400
+   },
+   "glider": {
+    "anims": {
+     "carry": {
+      "fps": 9,
+      "frames": [
+       "sq_glider_carry_0",
+       "sq_glider_carry_1"
+      ],
+      "loop": true
+     },
+     "glide": {
+      "fps": 6,
+      "frames": [
+       "sq_glider_glide_0",
+       "sq_glider_glide_1"
+      ],
+      "loop": true
+     },
+     "idle": {
+      "fps": 4,
+      "frames": [
+       "sq_glider_idle_0",
+       "sq_glider_idle_1"
+      ],
+      "loop": true
+     },
+     "jump": {
+      "fps": 8,
+      "frames": [
+       "sq_glider_jump_0",
+       "sq_glider_jump_1"
+      ],
+      "loop": false
+     },
+     "look": {
+      "fps": 5,
+      "frames": [
+       "sq_glider_look_0",
+       "sq_glider_look_1"
+      ],
+      "loop": true
+     },
+     "run": {
+      "fps": 14,
+      "frames": [
+       "sq_glider_run_0",
+       "sq_glider_run_1",
+       "sq_glider_run_2",
+       "sq_glider_run_3"
+      ],
+      "loop": true
+     },
+     "statue": {
+      "fps": 2,
+      "frames": [
+       "sq_glider_statue_0"
+      ],
+      "loop": true
+     },
+     "stun": {
+      "fps": 8,
+      "frames": [
+       "sq_glider_stun_0",
+       "sq_glider_stun_1"
+      ],
+      "loop": true
+     },
+     "taunt": {
+      "fps": 6,
+      "frames": [
+       "sq_glider_taunt_0",
+       "sq_glider_taunt_1"
+      ],
+      "loop": true
+     },
+     "throw": {
+      "fps": 10,
+      "frames": [
+       "sq_glider_throw_0",
+       "sq_glider_throw_1",
+       "sq_glider_throw_2"
+      ],
+      "loop": false
+     }
+    },
+    "score": 300
+   },
+   "goldtail": {
+    "anims": {
+     "carry": {
+      "fps": 9,
+      "frames": [
+       "sq_goldtail_carry_0",
+       "sq_goldtail_carry_1"
+      ],
+      "loop": true
+     },
+     "idle": {
+      "fps": 4,
+      "frames": [
+       "sq_goldtail_idle_0",
+       "sq_goldtail_idle_1"
+      ],
+      "loop": true
+     },
+     "jump": {
+      "fps": 8,
+      "frames": [
+       "sq_goldtail_jump_0",
+       "sq_goldtail_jump_1"
+      ],
+      "loop": false
+     },
+     "look": {
+      "fps": 5,
+      "frames": [
+       "sq_goldtail_look_0",
+       "sq_goldtail_look_1"
+      ],
+      "loop": true
+     },
+     "run": {
+      "fps": 14,
+      "frames": [
+       "sq_goldtail_run_0",
+       "sq_goldtail_run_1",
+       "sq_goldtail_run_2",
+       "sq_goldtail_run_3"
+      ],
+      "loop": true
+     },
+     "statue": {
+      "fps": 2,
+      "frames": [
+       "sq_goldtail_statue_0"
+      ],
+      "loop": true
+     },
+     "stun": {
+      "fps": 8,
+      "frames": [
+       "sq_goldtail_stun_0",
+       "sq_goldtail_stun_1"
+      ],
+      "loop": true
+     },
+     "taunt": {
+      "fps": 6,
+      "frames": [
+       "sq_goldtail_taunt_0",
+       "sq_goldtail_taunt_1"
+      ],
+      "loop": true
+     },
+     "throw": {
+      "fps": 10,
+      "frames": [
+       "sq_goldtail_throw_0",
+       "sq_goldtail_throw_1",
+       "sq_goldtail_throw_2"
+      ],
+      "loop": false
+     }
+    },
+    "score": 500
+   },
+   "sneaky": {
+    "anims": {
+     "carry": {
+      "fps": 9,
+      "frames": [
+       "sq_sneaky_carry_0",
+       "sq_sneaky_carry_1"
+      ],
+      "loop": true
+     },
+     "idle": {
+      "fps": 4,
+      "frames": [
+       "sq_sneaky_idle_0",
+       "sq_sneaky_idle_1"
+      ],
+      "loop": true
+     },
+     "jump": {
+      "fps": 8,
+      "frames": [
+       "sq_sneaky_jump_0",
+       "sq_sneaky_jump_1"
+      ],
+      "loop": false
+     },
+     "look": {
+      "fps": 5,
+      "frames": [
+       "sq_sneaky_look_0",
+       "sq_sneaky_look_1"
+      ],
+      "loop": true
+     },
+     "run": {
+      "fps": 14,
+      "frames": [
+       "sq_sneaky_run_0",
+       "sq_sneaky_run_1",
+       "sq_sneaky_run_2",
+       "sq_sneaky_run_3"
+      ],
+      "loop": true
+     },
+     "statue": {
+      "fps": 2,
+      "frames": [
+       "sq_sneaky_statue_0"
+      ],
+      "loop": true
+     },
+     "stun": {
+      "fps": 8,
+      "frames": [
+       "sq_sneaky_stun_0",
+       "sq_sneaky_stun_1"
+      ],
+      "loop": true
+     },
+     "taunt": {
+      "fps": 6,
+      "frames": [
+       "sq_sneaky_taunt_0",
+       "sq_sneaky_taunt_1"
+      ],
+      "loop": true
+     },
+     "throw": {
+      "fps": 10,
+      "frames": [
+       "sq_sneaky_throw_0",
+       "sq_sneaky_throw_1",
+       "sq_sneaky_throw_2"
+      ],
+      "loop": false
+     }
+    },
+    "score": 100
+   },
+   "tosser": {
+    "anims": {
+     "carry": {
+      "fps": 9,
+      "frames": [
+       "sq_tosser_carry_0",
+       "sq_tosser_carry_1"
+      ],
+      "loop": true
+     },
+     "idle": {
+      "fps": 4,
+      "frames": [
+       "sq_tosser_idle_0",
+       "sq_tosser_idle_1"
+      ],
+      "loop": true
+     },
+     "jump": {
+      "fps": 8,
+      "frames": [
+       "sq_tosser_jump_0",
+       "sq_tosser_jump_1"
+      ],
+      "loop": false
+     },
+     "look": {
+      "fps": 5,
+      "frames": [
+       "sq_tosser_look_0",
+       "sq_tosser_look_1"
+      ],
+      "loop": true
+     },
+     "run": {
+      "fps": 14,
+      "frames": [
+       "sq_tosser_run_0",
+       "sq_tosser_run_1",
+       "sq_tosser_run_2",
+       "sq_tosser_run_3"
+      ],
+      "loop": true
+     },
+     "statue": {
+      "fps": 2,
+      "frames": [
+       "sq_tosser_statue_0"
+      ],
+      "loop": true
+     },
+     "stun": {
+      "fps": 8,
+      "frames": [
+       "sq_tosser_stun_0",
+       "sq_tosser_stun_1"
+      ],
+      "loop": true
+     },
+     "taunt": {
+      "fps": 6,
+      "frames": [
+       "sq_tosser_taunt_0",
+       "sq_tosser_taunt_1"
+      ],
+      "loop": true
+     },
+     "throw": {
+      "fps": 10,
+      "frames": [
+       "sq_tosser_throw_0",
+       "sq_tosser_throw_1",
+       "sq_tosser_throw_2"
+      ],
+      "loop": false
+     }
+    },
+    "score": 150
+   },
+   "tunnel": {
+    "anims": {
+     "carry": {
+      "fps": 9,
+      "frames": [
+       "sq_tunnel_carry_0",
+       "sq_tunnel_carry_1"
+      ],
+      "loop": true
+     },
+     "idle": {
+      "fps": 4,
+      "frames": [
+       "sq_tunnel_idle_0",
+       "sq_tunnel_idle_1"
+      ],
+      "loop": true
+     },
+     "jump": {
+      "fps": 8,
+      "frames": [
+       "sq_tunnel_jump_0",
+       "sq_tunnel_jump_1"
+      ],
+      "loop": false
+     },
+     "look": {
+      "fps": 5,
+      "frames": [
+       "sq_tunnel_look_0",
+       "sq_tunnel_look_1"
+      ],
+      "loop": true
+     },
+     "run": {
+      "fps": 14,
+      "frames": [
+       "sq_tunnel_run_0",
+       "sq_tunnel_run_1",
+       "sq_tunnel_run_2",
+       "sq_tunnel_run_3"
+      ],
+      "loop": true
+     },
+     "statue": {
+      "fps": 2,
+      "frames": [
+       "sq_tunnel_statue_0"
+      ],
+      "loop": true
+     },
+     "stun": {
+      "fps": 8,
+      "frames": [
+       "sq_tunnel_stun_0",
+       "sq_tunnel_stun_1"
+      ],
+      "loop": true
+     },
+     "taunt": {
+      "fps": 6,
+      "frames": [
+       "sq_tunnel_taunt_0",
+       "sq_tunnel_taunt_1"
+      ],
+      "loop": true
+     },
+     "throw": {
+      "fps": 10,
+      "frames": [
+       "sq_tunnel_throw_0",
+       "sq_tunnel_throw_1",
+       "sq_tunnel_throw_2"
+      ],
+      "loop": false
+     }
+    },
+    "score": 250
+   }
+  },
+  "turtle": {
+   "point": {
+    "fps": 4,
+    "frames": [
+     "turtle_point_0",
+     "turtle_point_1"
+    ],
+    "loop": true
+   },
+   "tuck": {
+    "fps": 4,
+    "frames": [
+     "turtle_tuck_0",
+     "turtle_tuck_1"
+    ],
+    "loop": false
+   },
+   "walk": {
+    "fps": 4,
+    "frames": [
+     "turtle_walk_0",
+     "turtle_walk_1"
+    ],
+    "loop": true
+   }
+  }
+ },
+ "backgrounds": [
+  "backgrounds/bg_cheddar.jpg",
+  "backgrounds/bg_creek.jpg",
+  "backgrounds/bg_lookout.jpg",
+  "backgrounds/bg_stairway.jpg",
+  "backgrounds/bg_forest.jpg",
+  "backgrounds/bg_burrows.jpg",
+  "backgrounds/bg_factory.jpg",
+  "backgrounds/bg_vault.jpg"
+ ],
+ "boss": {
+  "cell": [
+   300,
+   280
+  ]
+ },
+ "champ": {
+  "anchor": [
+   100,
+   152
+  ],
+  "cell": [
+   200,
+   160
+  ]
+ },
+ "fx": {
+  "acorn": {
+   "frames": [
+    "fx_acorn_0"
+   ]
+  },
+  "acorn_big": {
+   "frames": [
+    "fx_acorn_big_0"
+   ]
+  },
+  "note": {
+   "frames": [
+    "fx_note_0",
+    "fx_note_1",
+    "fx_note_2"
+   ]
+  },
+  "puff": {
+   "frames": [
+    "fx_puff_0"
+   ]
+  },
+  "star": {
+   "frames": [
+    "fx_star_0",
+    "fx_star_1",
+    "fx_star_2"
+   ]
+  }
+ },
+ "llama": {
+  "cell": [
+   160,
+   210
+  ]
+ },
+ "props": {
+  "cage": {
+   "frames": [
+    "prop_cage_0"
+   ]
+  },
+  "chimney": {
+   "frames": [
+    "prop_chimney_0"
+   ]
+  },
+  "chute": {
+   "frames": [
+    "prop_chute_0"
+   ]
+  },
+  "door": {
+   "frames": [
+    "prop_door_0",
+    "prop_door_1",
+    "prop_door_2"
+   ]
+  },
+  "elevator": {
+   "frames": [
+    "prop_elevator_0"
+   ]
+  },
+  "machine": {
+   "frames": [
+    "prop_machine_0",
+    "prop_machine_1",
+    "prop_machine_2",
+    "prop_machine_3"
+   ]
+  },
+  "sign": {
+   "frames": [
+    "prop_sign_0",
+    "prop_sign_1"
+   ]
+  },
+  "switch": {
+   "frames": [
+    "prop_switch_0",
+    "prop_switch_1"
+   ]
+  },
+  "tree": {
+   "frames": [
+    "prop_tree_0"
+   ]
+  }
+ },
+ "sheets": {
+  "cast": {
+   "frames": {
+    "boss_confused_0": {
+     "h": 280,
+     "w": 300,
+     "x": 1192,
+     "y": 662
+    },
+    "boss_confused_1": {
+     "h": 280,
+     "w": 300,
+     "x": 1494,
+     "y": 662
+    },
+    "boss_idle_0": {
+     "h": 280,
+     "w": 300,
+     "x": 286,
+     "y": 662
+    },
+    "boss_idle_1": {
+     "h": 280,
+     "w": 300,
+     "x": 588,
+     "y": 662
+    },
+    "boss_idle_2": {
+     "h": 280,
+     "w": 300,
+     "x": 890,
+     "y": 662
+    },
+    "llama_bridge_0": {
+     "h": 210,
+     "w": 160,
+     "x": 3356,
+     "y": 662
+    },
+    "llama_idle_0": {
+     "h": 210,
+     "w": 160,
+     "x": 2708,
+     "y": 662
+    },
+    "llama_idle_1": {
+     "h": 210,
+     "w": 160,
+     "x": 2870,
+     "y": 662
+    },
+    "llama_point_0": {
+     "h": 210,
+     "w": 160,
+     "x": 3032,
+     "y": 662
+    },
+    "llama_point_1": {
+     "h": 210,
+     "w": 160,
+     "x": 3194,
+     "y": 662
+    },
+    "llama_spit_0": {
+     "h": 210,
+     "w": 160,
+     "x": 3518,
+     "y": 662
+    },
+    "llama_spit_1": {
+     "h": 210,
+     "w": 160,
+     "x": 3680,
+     "y": 662
+    },
+    "sq_decoy_carry_0": {
+     "h": 130,
+     "w": 140,
+     "x": 3552,
+     "y": 134
+    },
+    "sq_decoy_carry_1": {
+     "h": 130,
+     "w": 140,
+     "x": 3694,
+     "y": 134
+    },
+    "sq_decoy_idle_0": {
+     "h": 130,
+     "w": 140,
+     "x": 1706,
+     "y": 134
+    },
+    "sq_decoy_idle_1": {
+     "h": 130,
+     "w": 140,
+     "x": 1848,
+     "y": 134
+    },
+    "sq_decoy_jump_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2842,
+     "y": 134
+    },
+    "sq_decoy_jump_1": {
+     "h": 130,
+     "w": 140,
+     "x": 2984,
+     "y": 134
+    },
+    "sq_decoy_look_0": {
+     "h": 130,
+     "w": 140,
+     "x": 1990,
+     "y": 134
+    },
+    "sq_decoy_look_1": {
+     "h": 130,
+     "w": 140,
+     "x": 2132,
+     "y": 134
+    },
+    "sq_decoy_run_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2274,
+     "y": 134
+    },
+    "sq_decoy_run_1": {
+     "h": 130,
+     "w": 140,
+     "x": 2416,
+     "y": 134
+    },
+    "sq_decoy_run_2": {
+     "h": 130,
+     "w": 140,
+     "x": 2558,
+     "y": 134
+    },
+    "sq_decoy_run_3": {
+     "h": 130,
+     "w": 140,
+     "x": 2700,
+     "y": 134
+    },
+    "sq_decoy_statue_0": {
+     "h": 130,
+     "w": 140,
+     "x": 428,
+     "y": 266
+    },
+    "sq_decoy_stun_0": {
+     "h": 130,
+     "w": 140,
+     "x": 144,
+     "y": 266
+    },
+    "sq_decoy_stun_1": {
+     "h": 130,
+     "w": 140,
+     "x": 286,
+     "y": 266
+    },
+    "sq_decoy_taunt_0": {
+     "h": 130,
+     "w": 140,
+     "x": 3836,
+     "y": 134
+    },
+    "sq_decoy_taunt_1": {
+     "h": 130,
+     "w": 140,
+     "x": 2,
+     "y": 266
+    },
+    "sq_decoy_throw_0": {
+     "h": 130,
+     "w": 140,
+     "x": 3126,
+     "y": 134
+    },
+    "sq_decoy_throw_1": {
+     "h": 130,
+     "w": 140,
+     "x": 3268,
+     "y": 134
+    },
+    "sq_decoy_throw_2": {
+     "h": 130,
+     "w": 140,
+     "x": 3410,
+     "y": 134
+    },
+    "sq_foreman_carry_0": {
+     "h": 130,
+     "w": 140,
+     "x": 428,
+     "y": 530
+    },
+    "sq_foreman_carry_1": {
+     "h": 130,
+     "w": 140,
+     "x": 570,
+     "y": 530
+    },
+    "sq_foreman_idle_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2558,
+     "y": 398
+    },
+    "sq_foreman_idle_1": {
+     "h": 130,
+     "w": 140,
+     "x": 2700,
+     "y": 398
+    },
+    "sq_foreman_jump_0": {
+     "h": 130,
+     "w": 140,
+     "x": 3694,
+     "y": 398
+    },
+    "sq_foreman_jump_1": {
+     "h": 130,
+     "w": 140,
+     "x": 3836,
+     "y": 398
+    },
+    "sq_foreman_look_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2842,
+     "y": 398
+    },
+    "sq_foreman_look_1": {
+     "h": 130,
+     "w": 140,
+     "x": 2984,
+     "y": 398
+    },
+    "sq_foreman_run_0": {
+     "h": 130,
+     "w": 140,
+     "x": 3126,
+     "y": 398
+    },
+    "sq_foreman_run_1": {
+     "h": 130,
+     "w": 140,
+     "x": 3268,
+     "y": 398
+    },
+    "sq_foreman_run_2": {
+     "h": 130,
+     "w": 140,
+     "x": 3410,
+     "y": 398
+    },
+    "sq_foreman_run_3": {
+     "h": 130,
+     "w": 140,
+     "x": 3552,
+     "y": 398
+    },
+    "sq_foreman_statue_0": {
+     "h": 130,
+     "w": 140,
+     "x": 1280,
+     "y": 530
+    },
+    "sq_foreman_stun_0": {
+     "h": 130,
+     "w": 140,
+     "x": 996,
+     "y": 530
+    },
+    "sq_foreman_stun_1": {
+     "h": 130,
+     "w": 140,
+     "x": 1138,
+     "y": 530
+    },
+    "sq_foreman_taunt_0": {
+     "h": 130,
+     "w": 140,
+     "x": 712,
+     "y": 530
+    },
+    "sq_foreman_taunt_1": {
+     "h": 130,
+     "w": 140,
+     "x": 854,
+     "y": 530
+    },
+    "sq_foreman_throw_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2,
+     "y": 530
+    },
+    "sq_foreman_throw_1": {
+     "h": 130,
+     "w": 140,
+     "x": 144,
+     "y": 530
+    },
+    "sq_foreman_throw_2": {
+     "h": 130,
+     "w": 140,
+     "x": 286,
+     "y": 530
+    },
+    "sq_glider_carry_0": {
+     "h": 130,
+     "w": 140,
+     "x": 1280,
+     "y": 398
+    },
+    "sq_glider_carry_1": {
+     "h": 130,
+     "w": 140,
+     "x": 1422,
+     "y": 398
+    },
+    "sq_glider_glide_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2132,
+     "y": 398
+    },
+    "sq_glider_glide_1": {
+     "h": 130,
+     "w": 140,
+     "x": 2274,
+     "y": 398
+    },
+    "sq_glider_idle_0": {
+     "h": 130,
+     "w": 140,
+     "x": 3410,
+     "y": 266
+    },
+    "sq_glider_idle_1": {
+     "h": 130,
+     "w": 140,
+     "x": 3552,
+     "y": 266
+    },
+    "sq_glider_jump_0": {
+     "h": 130,
+     "w": 140,
+     "x": 570,
+     "y": 398
+    },
+    "sq_glider_jump_1": {
+     "h": 130,
+     "w": 140,
+     "x": 712,
+     "y": 398
+    },
+    "sq_glider_look_0": {
+     "h": 130,
+     "w": 140,
+     "x": 3694,
+     "y": 266
+    },
+    "sq_glider_look_1": {
+     "h": 130,
+     "w": 140,
+     "x": 3836,
+     "y": 266
+    },
+    "sq_glider_run_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2,
+     "y": 398
+    },
+    "sq_glider_run_1": {
+     "h": 130,
+     "w": 140,
+     "x": 144,
+     "y": 398
+    },
+    "sq_glider_run_2": {
+     "h": 130,
+     "w": 140,
+     "x": 286,
+     "y": 398
+    },
+    "sq_glider_run_3": {
+     "h": 130,
+     "w": 140,
+     "x": 428,
+     "y": 398
+    },
+    "sq_glider_statue_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2416,
+     "y": 398
+    },
+    "sq_glider_stun_0": {
+     "h": 130,
+     "w": 140,
+     "x": 1848,
+     "y": 398
+    },
+    "sq_glider_stun_1": {
+     "h": 130,
+     "w": 140,
+     "x": 1990,
+     "y": 398
+    },
+    "sq_glider_taunt_0": {
+     "h": 130,
+     "w": 140,
+     "x": 1564,
+     "y": 398
+    },
+    "sq_glider_taunt_1": {
+     "h": 130,
+     "w": 140,
+     "x": 1706,
+     "y": 398
+    },
+    "sq_glider_throw_0": {
+     "h": 130,
+     "w": 140,
+     "x": 854,
+     "y": 398
+    },
+    "sq_glider_throw_1": {
+     "h": 130,
+     "w": 140,
+     "x": 996,
+     "y": 398
+    },
+    "sq_glider_throw_2": {
+     "h": 130,
+     "w": 140,
+     "x": 1138,
+     "y": 398
+    },
+    "sq_goldtail_carry_0": {
+     "h": 130,
+     "w": 140,
+     "x": 3268,
+     "y": 530
+    },
+    "sq_goldtail_carry_1": {
+     "h": 130,
+     "w": 140,
+     "x": 3410,
+     "y": 530
+    },
+    "sq_goldtail_idle_0": {
+     "h": 130,
+     "w": 140,
+     "x": 1422,
+     "y": 530
+    },
+    "sq_goldtail_idle_1": {
+     "h": 130,
+     "w": 140,
+     "x": 1564,
+     "y": 530
+    },
+    "sq_goldtail_jump_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2558,
+     "y": 530
+    },
+    "sq_goldtail_jump_1": {
+     "h": 130,
+     "w": 140,
+     "x": 2700,
+     "y": 530
+    },
+    "sq_goldtail_look_0": {
+     "h": 130,
+     "w": 140,
+     "x": 1706,
+     "y": 530
+    },
+    "sq_goldtail_look_1": {
+     "h": 130,
+     "w": 140,
+     "x": 1848,
+     "y": 530
+    },
+    "sq_goldtail_run_0": {
+     "h": 130,
+     "w": 140,
+     "x": 1990,
+     "y": 530
+    },
+    "sq_goldtail_run_1": {
+     "h": 130,
+     "w": 140,
+     "x": 2132,
+     "y": 530
+    },
+    "sq_goldtail_run_2": {
+     "h": 130,
+     "w": 140,
+     "x": 2274,
+     "y": 530
+    },
+    "sq_goldtail_run_3": {
+     "h": 130,
+     "w": 140,
+     "x": 2416,
+     "y": 530
+    },
+    "sq_goldtail_statue_0": {
+     "h": 130,
+     "w": 140,
+     "x": 144,
+     "y": 662
+    },
+    "sq_goldtail_stun_0": {
+     "h": 130,
+     "w": 140,
+     "x": 3836,
+     "y": 530
+    },
+    "sq_goldtail_stun_1": {
+     "h": 130,
+     "w": 140,
+     "x": 2,
+     "y": 662
+    },
+    "sq_goldtail_taunt_0": {
+     "h": 130,
+     "w": 140,
+     "x": 3552,
+     "y": 530
+    },
+    "sq_goldtail_taunt_1": {
+     "h": 130,
+     "w": 140,
+     "x": 3694,
+     "y": 530
+    },
+    "sq_goldtail_throw_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2842,
+     "y": 530
+    },
+    "sq_goldtail_throw_1": {
+     "h": 130,
+     "w": 140,
+     "x": 2984,
+     "y": 530
+    },
+    "sq_goldtail_throw_2": {
+     "h": 130,
+     "w": 140,
+     "x": 3126,
+     "y": 530
+    },
+    "sq_sneaky_carry_0": {
+     "h": 130,
+     "w": 140,
+     "x": 1848,
+     "y": 2
+    },
+    "sq_sneaky_carry_1": {
+     "h": 130,
+     "w": 140,
+     "x": 1990,
+     "y": 2
+    },
+    "sq_sneaky_idle_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2,
+     "y": 2
+    },
+    "sq_sneaky_idle_1": {
+     "h": 130,
+     "w": 140,
+     "x": 144,
+     "y": 2
+    },
+    "sq_sneaky_jump_0": {
+     "h": 130,
+     "w": 140,
+     "x": 1138,
+     "y": 2
+    },
+    "sq_sneaky_jump_1": {
+     "h": 130,
+     "w": 140,
+     "x": 1280,
+     "y": 2
+    },
+    "sq_sneaky_look_0": {
+     "h": 130,
+     "w": 140,
+     "x": 286,
+     "y": 2
+    },
+    "sq_sneaky_look_1": {
+     "h": 130,
+     "w": 140,
+     "x": 428,
+     "y": 2
+    },
+    "sq_sneaky_run_0": {
+     "h": 130,
+     "w": 140,
+     "x": 570,
+     "y": 2
+    },
+    "sq_sneaky_run_1": {
+     "h": 130,
+     "w": 140,
+     "x": 712,
+     "y": 2
+    },
+    "sq_sneaky_run_2": {
+     "h": 130,
+     "w": 140,
+     "x": 854,
+     "y": 2
+    },
+    "sq_sneaky_run_3": {
+     "h": 130,
+     "w": 140,
+     "x": 996,
+     "y": 2
+    },
+    "sq_sneaky_statue_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2700,
+     "y": 2
+    },
+    "sq_sneaky_stun_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2416,
+     "y": 2
+    },
+    "sq_sneaky_stun_1": {
+     "h": 130,
+     "w": 140,
+     "x": 2558,
+     "y": 2
+    },
+    "sq_sneaky_taunt_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2132,
+     "y": 2
+    },
+    "sq_sneaky_taunt_1": {
+     "h": 130,
+     "w": 140,
+     "x": 2274,
+     "y": 2
+    },
+    "sq_sneaky_throw_0": {
+     "h": 130,
+     "w": 140,
+     "x": 1422,
+     "y": 2
+    },
+    "sq_sneaky_throw_1": {
+     "h": 130,
+     "w": 140,
+     "x": 1564,
+     "y": 2
+    },
+    "sq_sneaky_throw_2": {
+     "h": 130,
+     "w": 140,
+     "x": 1706,
+     "y": 2
+    },
+    "sq_tosser_carry_0": {
+     "h": 130,
+     "w": 140,
+     "x": 712,
+     "y": 134
+    },
+    "sq_tosser_carry_1": {
+     "h": 130,
+     "w": 140,
+     "x": 854,
+     "y": 134
+    },
+    "sq_tosser_idle_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2842,
+     "y": 2
+    },
+    "sq_tosser_idle_1": {
+     "h": 130,
+     "w": 140,
+     "x": 2984,
+     "y": 2
+    },
+    "sq_tosser_jump_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2,
+     "y": 134
+    },
+    "sq_tosser_jump_1": {
+     "h": 130,
+     "w": 140,
+     "x": 144,
+     "y": 134
+    },
+    "sq_tosser_look_0": {
+     "h": 130,
+     "w": 140,
+     "x": 3126,
+     "y": 2
+    },
+    "sq_tosser_look_1": {
+     "h": 130,
+     "w": 140,
+     "x": 3268,
+     "y": 2
+    },
+    "sq_tosser_run_0": {
+     "h": 130,
+     "w": 140,
+     "x": 3410,
+     "y": 2
+    },
+    "sq_tosser_run_1": {
+     "h": 130,
+     "w": 140,
+     "x": 3552,
+     "y": 2
+    },
+    "sq_tosser_run_2": {
+     "h": 130,
+     "w": 140,
+     "x": 3694,
+     "y": 2
+    },
+    "sq_tosser_run_3": {
+     "h": 130,
+     "w": 140,
+     "x": 3836,
+     "y": 2
+    },
+    "sq_tosser_statue_0": {
+     "h": 130,
+     "w": 140,
+     "x": 1564,
+     "y": 134
+    },
+    "sq_tosser_stun_0": {
+     "h": 130,
+     "w": 140,
+     "x": 1280,
+     "y": 134
+    },
+    "sq_tosser_stun_1": {
+     "h": 130,
+     "w": 140,
+     "x": 1422,
+     "y": 134
+    },
+    "sq_tosser_taunt_0": {
+     "h": 130,
+     "w": 140,
+     "x": 996,
+     "y": 134
+    },
+    "sq_tosser_taunt_1": {
+     "h": 130,
+     "w": 140,
+     "x": 1138,
+     "y": 134
+    },
+    "sq_tosser_throw_0": {
+     "h": 130,
+     "w": 140,
+     "x": 286,
+     "y": 134
+    },
+    "sq_tosser_throw_1": {
+     "h": 130,
+     "w": 140,
+     "x": 428,
+     "y": 134
+    },
+    "sq_tosser_throw_2": {
+     "h": 130,
+     "w": 140,
+     "x": 570,
+     "y": 134
+    },
+    "sq_tunnel_carry_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2416,
+     "y": 266
+    },
+    "sq_tunnel_carry_1": {
+     "h": 130,
+     "w": 140,
+     "x": 2558,
+     "y": 266
+    },
+    "sq_tunnel_idle_0": {
+     "h": 130,
+     "w": 140,
+     "x": 570,
+     "y": 266
+    },
+    "sq_tunnel_idle_1": {
+     "h": 130,
+     "w": 140,
+     "x": 712,
+     "y": 266
+    },
+    "sq_tunnel_jump_0": {
+     "h": 130,
+     "w": 140,
+     "x": 1706,
+     "y": 266
+    },
+    "sq_tunnel_jump_1": {
+     "h": 130,
+     "w": 140,
+     "x": 1848,
+     "y": 266
+    },
+    "sq_tunnel_look_0": {
+     "h": 130,
+     "w": 140,
+     "x": 854,
+     "y": 266
+    },
+    "sq_tunnel_look_1": {
+     "h": 130,
+     "w": 140,
+     "x": 996,
+     "y": 266
+    },
+    "sq_tunnel_run_0": {
+     "h": 130,
+     "w": 140,
+     "x": 1138,
+     "y": 266
+    },
+    "sq_tunnel_run_1": {
+     "h": 130,
+     "w": 140,
+     "x": 1280,
+     "y": 266
+    },
+    "sq_tunnel_run_2": {
+     "h": 130,
+     "w": 140,
+     "x": 1422,
+     "y": 266
+    },
+    "sq_tunnel_run_3": {
+     "h": 130,
+     "w": 140,
+     "x": 1564,
+     "y": 266
+    },
+    "sq_tunnel_statue_0": {
+     "h": 130,
+     "w": 140,
+     "x": 3268,
+     "y": 266
+    },
+    "sq_tunnel_stun_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2984,
+     "y": 266
+    },
+    "sq_tunnel_stun_1": {
+     "h": 130,
+     "w": 140,
+     "x": 3126,
+     "y": 266
+    },
+    "sq_tunnel_taunt_0": {
+     "h": 130,
+     "w": 140,
+     "x": 2700,
+     "y": 266
+    },
+    "sq_tunnel_taunt_1": {
+     "h": 130,
+     "w": 140,
+     "x": 2842,
+     "y": 266
+    },
+    "sq_tunnel_throw_0": {
+     "h": 130,
+     "w": 140,
+     "x": 1990,
+     "y": 266
+    },
+    "sq_tunnel_throw_1": {
+     "h": 130,
+     "w": 140,
+     "x": 2132,
+     "y": 266
+    },
+    "sq_tunnel_throw_2": {
+     "h": 130,
+     "w": 140,
+     "x": 2274,
+     "y": 266
+    },
+    "turtle_point_0": {
+     "h": 100,
+     "w": 150,
+     "x": 2100,
+     "y": 662
+    },
+    "turtle_point_1": {
+     "h": 100,
+     "w": 150,
+     "x": 2252,
+     "y": 662
+    },
+    "turtle_tuck_0": {
+     "h": 100,
+     "w": 150,
+     "x": 2404,
+     "y": 662
+    },
+    "turtle_tuck_1": {
+     "h": 100,
+     "w": 150,
+     "x": 2556,
+     "y": 662
+    },
+    "turtle_walk_0": {
+     "h": 100,
+     "w": 150,
+     "x": 1796,
+     "y": 662
+    },
+    "turtle_walk_1": {
+     "h": 100,
+     "w": 150,
+     "x": 1948,
+     "y": 662
+    }
+   },
+   "h": 946,
+   "image": "sprites/cast.png",
+   "w": 3980
+  },
+  "champ": {
+   "frames": {
+    "champ_bark_0": {
+     "h": 160,
+     "w": 200,
+     "x": 2,
+     "y": 164
+    },
+    "champ_bark_1": {
+     "h": 160,
+     "w": 200,
+     "x": 204,
+     "y": 164
+    },
+    "champ_bark_2": {
+     "h": 160,
+     "w": 200,
+     "x": 406,
+     "y": 164
+    },
+    "champ_bark_3": {
+     "h": 160,
+     "w": 200,
+     "x": 608,
+     "y": 164
+    },
+    "champ_carry_0": {
+     "h": 160,
+     "w": 200,
+     "x": 2628,
+     "y": 326
+    },
+    "champ_carry_1": {
+     "h": 160,
+     "w": 200,
+     "x": 2830,
+     "y": 326
+    },
+    "champ_carry_2": {
+     "h": 160,
+     "w": 200,
+     "x": 3032,
+     "y": 326
+    },
+    "champ_carry_3": {
+     "h": 160,
+     "w": 200,
+     "x": 3234,
+     "y": 326
+    },
+    "champ_celebrate_0": {
+     "h": 160,
+     "w": 200,
+     "x": 810,
+     "y": 326
+    },
+    "champ_celebrate_1": {
+     "h": 160,
+     "w": 200,
+     "x": 1012,
+     "y": 326
+    },
+    "champ_celebrate_2": {
+     "h": 160,
+     "w": 200,
+     "x": 1214,
+     "y": 326
+    },
+    "champ_celebrate_3": {
+     "h": 160,
+     "w": 200,
+     "x": 1416,
+     "y": 326
+    },
+    "champ_climb_0": {
+     "h": 160,
+     "w": 200,
+     "x": 3436,
+     "y": 326
+    },
+    "champ_climb_1": {
+     "h": 160,
+     "w": 200,
+     "x": 3638,
+     "y": 326
+    },
+    "champ_climb_2": {
+     "h": 160,
+     "w": 200,
+     "x": 3840,
+     "y": 326
+    },
+    "champ_climb_3": {
+     "h": 160,
+     "w": 200,
+     "x": 2,
+     "y": 488
+    },
+    "champ_dig_0": {
+     "h": 160,
+     "w": 200,
+     "x": 1618,
+     "y": 164
+    },
+    "champ_dig_1": {
+     "h": 160,
+     "w": 200,
+     "x": 1820,
+     "y": 164
+    },
+    "champ_dig_2": {
+     "h": 160,
+     "w": 200,
+     "x": 2022,
+     "y": 164
+    },
+    "champ_distracted_0": {
+     "h": 160,
+     "w": 200,
+     "x": 1618,
+     "y": 326
+    },
+    "champ_distracted_1": {
+     "h": 160,
+     "w": 200,
+     "x": 1820,
+     "y": 326
+    },
+    "champ_distracted_2": {
+     "h": 160,
+     "w": 200,
+     "x": 2022,
+     "y": 326
+    },
+    "champ_dizzy_0": {
+     "h": 160,
+     "w": 200,
+     "x": 204,
+     "y": 326
+    },
+    "champ_dizzy_1": {
+     "h": 160,
+     "w": 200,
+     "x": 406,
+     "y": 326
+    },
+    "champ_dizzy_2": {
+     "h": 160,
+     "w": 200,
+     "x": 608,
+     "y": 326
+    },
+    "champ_eat_0": {
+     "h": 160,
+     "w": 200,
+     "x": 2628,
+     "y": 164
+    },
+    "champ_eat_1": {
+     "h": 160,
+     "w": 200,
+     "x": 2830,
+     "y": 164
+    },
+    "champ_eat_2": {
+     "h": 160,
+     "w": 200,
+     "x": 3032,
+     "y": 164
+    },
+    "champ_eat_3": {
+     "h": 160,
+     "w": 200,
+     "x": 3234,
+     "y": 164
+    },
+    "champ_gas_0": {
+     "h": 160,
+     "w": 200,
+     "x": 3436,
+     "y": 164
+    },
+    "champ_gas_1": {
+     "h": 160,
+     "w": 200,
+     "x": 3638,
+     "y": 164
+    },
+    "champ_gas_2": {
+     "h": 160,
+     "w": 200,
+     "x": 3840,
+     "y": 164
+    },
+    "champ_gas_3": {
+     "h": 160,
+     "w": 200,
+     "x": 2,
+     "y": 326
+    },
+    "champ_hurt_0": {
+     "h": 160,
+     "w": 200,
+     "x": 2224,
+     "y": 326
+    },
+    "champ_hurt_1": {
+     "h": 160,
+     "w": 200,
+     "x": 2426,
+     "y": 326
+    },
+    "champ_idle_0": {
+     "h": 160,
+     "w": 200,
+     "x": 2,
+     "y": 2
+    },
+    "champ_idle_1": {
+     "h": 160,
+     "w": 200,
+     "x": 204,
+     "y": 2
+    },
+    "champ_idle_2": {
+     "h": 160,
+     "w": 200,
+     "x": 406,
+     "y": 2
+    },
+    "champ_idle_3": {
+     "h": 160,
+     "w": 200,
+     "x": 608,
+     "y": 2
+    },
+    "champ_idle_4": {
+     "h": 160,
+     "w": 200,
+     "x": 810,
+     "y": 2
+    },
+    "champ_idle_5": {
+     "h": 160,
+     "w": 200,
+     "x": 1012,
+     "y": 2
+    },
+    "champ_jump_0": {
+     "h": 160,
+     "w": 200,
+     "x": 810,
+     "y": 164
+    },
+    "champ_jump_1": {
+     "h": 160,
+     "w": 200,
+     "x": 1012,
+     "y": 164
+    },
+    "champ_jump_2": {
+     "h": 160,
+     "w": 200,
+     "x": 1214,
+     "y": 164
+    },
+    "champ_jump_3": {
+     "h": 160,
+     "w": 200,
+     "x": 1416,
+     "y": 164
+    },
+    "champ_run_0": {
+     "h": 160,
+     "w": 200,
+     "x": 2022,
+     "y": 2
+    },
+    "champ_run_1": {
+     "h": 160,
+     "w": 200,
+     "x": 2224,
+     "y": 2
+    },
+    "champ_run_2": {
+     "h": 160,
+     "w": 200,
+     "x": 2426,
+     "y": 2
+    },
+    "champ_run_3": {
+     "h": 160,
+     "w": 200,
+     "x": 2628,
+     "y": 2
+    },
+    "champ_run_4": {
+     "h": 160,
+     "w": 200,
+     "x": 2830,
+     "y": 2
+    },
+    "champ_run_5": {
+     "h": 160,
+     "w": 200,
+     "x": 3032,
+     "y": 2
+    },
+    "champ_sing_0": {
+     "h": 160,
+     "w": 200,
+     "x": 204,
+     "y": 488
+    },
+    "champ_sing_1": {
+     "h": 160,
+     "w": 200,
+     "x": 406,
+     "y": 488
+    },
+    "champ_sing_2": {
+     "h": 160,
+     "w": 200,
+     "x": 608,
+     "y": 488
+    },
+    "champ_sing_3": {
+     "h": 160,
+     "w": 200,
+     "x": 810,
+     "y": 488
+    },
+    "champ_slide_0": {
+     "h": 160,
+     "w": 200,
+     "x": 2224,
+     "y": 164
+    },
+    "champ_slide_1": {
+     "h": 160,
+     "w": 200,
+     "x": 2426,
+     "y": 164
+    },
+    "champ_sniff_0": {
+     "h": 160,
+     "w": 200,
+     "x": 3234,
+     "y": 2
+    },
+    "champ_sniff_1": {
+     "h": 160,
+     "w": 200,
+     "x": 3436,
+     "y": 2
+    },
+    "champ_sniff_2": {
+     "h": 160,
+     "w": 200,
+     "x": 3638,
+     "y": 2
+    },
+    "champ_sniff_3": {
+     "h": 160,
+     "w": 200,
+     "x": 3840,
+     "y": 2
+    },
+    "champ_walk_0": {
+     "h": 160,
+     "w": 200,
+     "x": 1214,
+     "y": 2
+    },
+    "champ_walk_1": {
+     "h": 160,
+     "w": 200,
+     "x": 1416,
+     "y": 2
+    },
+    "champ_walk_2": {
+     "h": 160,
+     "w": 200,
+     "x": 1618,
+     "y": 2
+    },
+    "champ_walk_3": {
+     "h": 160,
+     "w": 200,
+     "x": 1820,
+     "y": 2
+    }
+   },
+   "h": 652,
+   "image": "sprites/champ.png",
+   "w": 4044
+  },
+  "items": {
+   "frames": {
+    "cheese_crumb_0": {
+     "h": 40,
+     "w": 40,
+     "x": 2,
+     "y": 2
+    },
+    "cheese_crumb_1": {
+     "h": 40,
+     "w": 40,
+     "x": 44,
+     "y": 2
+    },
+    "cheese_crumb_2": {
+     "h": 40,
+     "w": 40,
+     "x": 86,
+     "y": 2
+    },
+    "cheese_crumb_3": {
+     "h": 40,
+     "w": 40,
+     "x": 128,
+     "y": 2
+    },
+    "cheese_cube_0": {
+     "h": 56,
+     "w": 56,
+     "x": 170,
+     "y": 2
+    },
+    "cheese_cube_1": {
+     "h": 56,
+     "w": 56,
+     "x": 228,
+     "y": 2
+    },
+    "cheese_cube_2": {
+     "h": 56,
+     "w": 56,
+     "x": 286,
+     "y": 2
+    },
+    "cheese_cube_3": {
+     "h": 56,
+     "w": 56,
+     "x": 344,
+     "y": 2
+    },
+    "cheese_fake_0": {
+     "h": 72,
+     "w": 72,
+     "x": 3010,
+     "y": 2
+    },
+    "cheese_fake_1": {
+     "h": 72,
+     "w": 72,
+     "x": 3084,
+     "y": 2
+    },
+    "cheese_fake_2": {
+     "h": 72,
+     "w": 72,
+     "x": 3158,
+     "y": 2
+    },
+    "cheese_fake_3": {
+     "h": 72,
+     "w": 72,
+     "x": 3232,
+     "y": 2
+    },
+    "cheese_golden_0": {
+     "h": 104,
+     "w": 104,
+     "x": 1514,
+     "y": 2
+    },
+    "cheese_golden_1": {
+     "h": 104,
+     "w": 104,
+     "x": 1620,
+     "y": 2
+    },
+    "cheese_golden_2": {
+     "h": 104,
+     "w": 104,
+     "x": 1726,
+     "y": 2
+    },
+    "cheese_golden_3": {
+     "h": 104,
+     "w": 104,
+     "x": 1832,
+     "y": 2
+    },
+    "cheese_gorgonzola_0": {
+     "h": 104,
+     "w": 104,
+     "x": 1938,
+     "y": 2
+    },
+    "cheese_gorgonzola_1": {
+     "h": 104,
+     "w": 104,
+     "x": 2044,
+     "y": 2
+    },
+    "cheese_gorgonzola_2": {
+     "h": 104,
+     "w": 104,
+     "x": 2150,
+     "y": 2
+    },
+    "cheese_gorgonzola_3": {
+     "h": 104,
+     "w": 104,
+     "x": 2256,
+     "y": 2
+    },
+    "cheese_moon_0": {
+     "h": 160,
+     "w": 160,
+     "x": 2362,
+     "y": 2
+    },
+    "cheese_moon_1": {
+     "h": 160,
+     "w": 160,
+     "x": 2524,
+     "y": 2
+    },
+    "cheese_moon_2": {
+     "h": 160,
+     "w": 160,
+     "x": 2686,
+     "y": 2
+    },
+    "cheese_moon_3": {
+     "h": 160,
+     "w": 160,
+     "x": 2848,
+     "y": 2
+    },
+    "cheese_singing_0": {
+     "h": 104,
+     "w": 104,
+     "x": 1090,
+     "y": 2
+    },
+    "cheese_singing_1": {
+     "h": 104,
+     "w": 104,
+     "x": 1196,
+     "y": 2
+    },
+    "cheese_singing_2": {
+     "h": 104,
+     "w": 104,
+     "x": 1302,
+     "y": 2
+    },
+    "cheese_singing_3": {
+     "h": 104,
+     "w": 104,
+     "x": 1408,
+     "y": 2
+    },
+    "cheese_wedge_0": {
+     "h": 72,
+     "w": 72,
+     "x": 402,
+     "y": 2
+    },
+    "cheese_wedge_1": {
+     "h": 72,
+     "w": 72,
+     "x": 476,
+     "y": 2
+    },
+    "cheese_wedge_2": {
+     "h": 72,
+     "w": 72,
+     "x": 550,
+     "y": 2
+    },
+    "cheese_wedge_3": {
+     "h": 72,
+     "w": 72,
+     "x": 624,
+     "y": 2
+    },
+    "cheese_wheel_0": {
+     "h": 96,
+     "w": 96,
+     "x": 698,
+     "y": 2
+    },
+    "cheese_wheel_1": {
+     "h": 96,
+     "w": 96,
+     "x": 796,
+     "y": 2
+    },
+    "cheese_wheel_2": {
+     "h": 96,
+     "w": 96,
+     "x": 894,
+     "y": 2
+    },
+    "cheese_wheel_3": {
+     "h": 96,
+     "w": 96,
+     "x": 992,
+     "y": 2
+    },
+    "fx_acorn_0": {
+     "h": 56,
+     "w": 56,
+     "x": 3226,
+     "y": 680
+    },
+    "fx_acorn_big_0": {
+     "h": 128,
+     "w": 128,
+     "x": 3284,
+     "y": 680
+    },
+    "fx_note_0": {
+     "h": 40,
+     "w": 40,
+     "x": 3540,
+     "y": 680
+    },
+    "fx_note_1": {
+     "h": 40,
+     "w": 40,
+     "x": 3582,
+     "y": 680
+    },
+    "fx_note_2": {
+     "h": 40,
+     "w": 40,
+     "x": 3624,
+     "y": 680
+    },
+    "fx_puff_0": {
+     "h": 48,
+     "w": 48,
+     "x": 3666,
+     "y": 680
+    },
+    "fx_star_0": {
+     "h": 40,
+     "w": 40,
+     "x": 3414,
+     "y": 680
+    },
+    "fx_star_1": {
+     "h": 40,
+     "w": 40,
+     "x": 3456,
+     "y": 680
+    },
+    "fx_star_2": {
+     "h": 40,
+     "w": 40,
+     "x": 3498,
+     "y": 680
+    },
+    "gas_blue_0": {
+     "h": 224,
+     "w": 224,
+     "x": 454,
+     "y": 228
+    },
+    "gas_blue_1": {
+     "h": 224,
+     "w": 224,
+     "x": 680,
+     "y": 228
+    },
+    "gas_blue_2": {
+     "h": 224,
+     "w": 224,
+     "x": 906,
+     "y": 228
+    },
+    "gas_blue_3": {
+     "h": 224,
+     "w": 224,
+     "x": 1132,
+     "y": 228
+    },
+    "gas_blue_4": {
+     "h": 224,
+     "w": 224,
+     "x": 1358,
+     "y": 228
+    },
+    "gas_green_0": {
+     "h": 224,
+     "w": 224,
+     "x": 3306,
+     "y": 2
+    },
+    "gas_green_1": {
+     "h": 224,
+     "w": 224,
+     "x": 3532,
+     "y": 2
+    },
+    "gas_green_2": {
+     "h": 224,
+     "w": 224,
+     "x": 3758,
+     "y": 2
+    },
+    "gas_green_3": {
+     "h": 224,
+     "w": 224,
+     "x": 2,
+     "y": 228
+    },
+    "gas_green_4": {
+     "h": 224,
+     "w": 224,
+     "x": 228,
+     "y": 228
+    },
+    "gas_jet_0": {
+     "h": 190,
+     "w": 520,
+     "x": 906,
+     "y": 454
+    },
+    "gas_jet_1": {
+     "h": 190,
+     "w": 520,
+     "x": 1428,
+     "y": 454
+    },
+    "gas_jet_2": {
+     "h": 190,
+     "w": 520,
+     "x": 1950,
+     "y": 454
+    },
+    "gas_jet_3": {
+     "h": 190,
+     "w": 520,
+     "x": 2472,
+     "y": 454
+    },
+    "gas_purple_0": {
+     "h": 224,
+     "w": 224,
+     "x": 2714,
+     "y": 228
+    },
+    "gas_purple_1": {
+     "h": 224,
+     "w": 224,
+     "x": 2940,
+     "y": 228
+    },
+    "gas_purple_2": {
+     "h": 224,
+     "w": 224,
+     "x": 3166,
+     "y": 228
+    },
+    "gas_purple_3": {
+     "h": 224,
+     "w": 224,
+     "x": 3392,
+     "y": 228
+    },
+    "gas_purple_4": {
+     "h": 224,
+     "w": 224,
+     "x": 3618,
+     "y": 228
+    },
+    "gas_rainbow_0": {
+     "h": 224,
+     "w": 224,
+     "x": 3844,
+     "y": 228
+    },
+    "gas_rainbow_1": {
+     "h": 224,
+     "w": 224,
+     "x": 2,
+     "y": 454
+    },
+    "gas_rainbow_2": {
+     "h": 224,
+     "w": 224,
+     "x": 228,
+     "y": 454
+    },
+    "gas_rainbow_3": {
+     "h": 224,
+     "w": 224,
+     "x": 454,
+     "y": 454
+    },
+    "gas_rainbow_4": {
+     "h": 224,
+     "w": 224,
+     "x": 680,
+     "y": 454
+    },
+    "gas_yellow_0": {
+     "h": 224,
+     "w": 224,
+     "x": 1584,
+     "y": 228
+    },
+    "gas_yellow_1": {
+     "h": 224,
+     "w": 224,
+     "x": 1810,
+     "y": 228
+    },
+    "gas_yellow_2": {
+     "h": 224,
+     "w": 224,
+     "x": 2036,
+     "y": 228
+    },
+    "gas_yellow_3": {
+     "h": 224,
+     "w": 224,
+     "x": 2262,
+     "y": 228
+    },
+    "gas_yellow_4": {
+     "h": 224,
+     "w": 224,
+     "x": 2488,
+     "y": 228
+    },
+    "prop_cage_0": {
+     "h": 96,
+     "w": 96,
+     "x": 1406,
+     "y": 680
+    },
+    "prop_chimney_0": {
+     "h": 136,
+     "w": 96,
+     "x": 2090,
+     "y": 680
+    },
+    "prop_chute_0": {
+     "h": 96,
+     "w": 96,
+     "x": 1504,
+     "y": 680
+    },
+    "prop_door_0": {
+     "h": 192,
+     "w": 96,
+     "x": 1602,
+     "y": 680
+    },
+    "prop_door_1": {
+     "h": 192,
+     "w": 96,
+     "x": 1700,
+     "y": 680
+    },
+    "prop_door_2": {
+     "h": 192,
+     "w": 96,
+     "x": 1798,
+     "y": 680
+    },
+    "prop_elevator_0": {
+     "h": 44,
+     "w": 192,
+     "x": 1896,
+     "y": 680
+    },
+    "prop_machine_0": {
+     "h": 192,
+     "w": 192,
+     "x": 2450,
+     "y": 680
+    },
+    "prop_machine_1": {
+     "h": 192,
+     "w": 192,
+     "x": 2644,
+     "y": 680
+    },
+    "prop_machine_2": {
+     "h": 192,
+     "w": 192,
+     "x": 2838,
+     "y": 680
+    },
+    "prop_machine_3": {
+     "h": 192,
+     "w": 192,
+     "x": 3032,
+     "y": 680
+    },
+    "prop_sign_0": {
+     "h": 112,
+     "w": 112,
+     "x": 982,
+     "y": 680
+    },
+    "prop_sign_1": {
+     "h": 112,
+     "w": 112,
+     "x": 1096,
+     "y": 680
+    },
+    "prop_switch_0": {
+     "h": 96,
+     "w": 96,
+     "x": 1210,
+     "y": 680
+    },
+    "prop_switch_1": {
+     "h": 96,
+     "w": 96,
+     "x": 1308,
+     "y": 680
+    },
+    "prop_tree_0": {
+     "h": 320,
+     "w": 260,
+     "x": 2188,
+     "y": 680
+    },
+    "tile_brick_0": {
+     "h": 96,
+     "w": 96,
+     "x": 884,
+     "y": 680
+    },
+    "tile_conveyor_l_0": {
+     "h": 96,
+     "w": 96,
+     "x": 3680,
+     "y": 454
+    },
+    "tile_conveyor_l_1": {
+     "h": 96,
+     "w": 96,
+     "x": 3778,
+     "y": 454
+    },
+    "tile_conveyor_l_2": {
+     "h": 96,
+     "w": 96,
+     "x": 3876,
+     "y": 454
+    },
+    "tile_conveyor_l_3": {
+     "h": 96,
+     "w": 96,
+     "x": 3974,
+     "y": 454
+    },
+    "tile_conveyor_r_0": {
+     "h": 96,
+     "w": 96,
+     "x": 2,
+     "y": 680
+    },
+    "tile_conveyor_r_1": {
+     "h": 96,
+     "w": 96,
+     "x": 100,
+     "y": 680
+    },
+    "tile_conveyor_r_2": {
+     "h": 96,
+     "w": 96,
+     "x": 198,
+     "y": 680
+    },
+    "tile_conveyor_r_3": {
+     "h": 96,
+     "w": 96,
+     "x": 296,
+     "y": 680
+    },
+    "tile_crate_0": {
+     "h": 96,
+     "w": 96,
+     "x": 492,
+     "y": 680
+    },
+    "tile_dirt_0": {
+     "h": 96,
+     "w": 96,
+     "x": 3092,
+     "y": 454
+    },
+    "tile_girder_0": {
+     "h": 96,
+     "w": 96,
+     "x": 3386,
+     "y": 454
+    },
+    "tile_grass_0": {
+     "h": 96,
+     "w": 96,
+     "x": 2994,
+     "y": 454
+    },
+    "tile_hole_0": {
+     "h": 96,
+     "w": 96,
+     "x": 688,
+     "y": 680
+    },
+    "tile_ladder_0": {
+     "h": 96,
+     "w": 96,
+     "x": 3484,
+     "y": 454
+    },
+    "tile_platform_0": {
+     "h": 96,
+     "w": 96,
+     "x": 3288,
+     "y": 454
+    },
+    "tile_spikes_0": {
+     "h": 96,
+     "w": 96,
+     "x": 394,
+     "y": 680
+    },
+    "tile_stone_0": {
+     "h": 96,
+     "w": 96,
+     "x": 3190,
+     "y": 454
+    },
+    "tile_trunk_0": {
+     "h": 96,
+     "w": 96,
+     "x": 590,
+     "y": 680
+    },
+    "tile_vault_0": {
+     "h": 96,
+     "w": 96,
+     "x": 786,
+     "y": 680
+    },
+    "tile_water_0": {
+     "h": 96,
+     "w": 96,
+     "x": 3582,
+     "y": 454
+    }
+   },
+   "h": 1004,
+   "image": "sprites/items.png",
+   "w": 4074
+  }
+ },
+ "squirrel": {
+  "anchor": [
+   70,
+   122
+  ],
+  "cell": [
+   140,
+   130
+  ]
+ },
+ "tile": 96,
+ "tiles": {
+  "brick": {
+   "frames": [
+    "tile_brick_0"
+   ],
+   "size": 96
+  },
+  "conveyor_l": {
+   "frames": [
+    "tile_conveyor_l_0",
+    "tile_conveyor_l_1",
+    "tile_conveyor_l_2",
+    "tile_conveyor_l_3"
+   ],
+   "size": 96
+  },
+  "conveyor_r": {
+   "frames": [
+    "tile_conveyor_r_0",
+    "tile_conveyor_r_1",
+    "tile_conveyor_r_2",
+    "tile_conveyor_r_3"
+   ],
+   "size": 96
+  },
+  "crate": {
+   "frames": [
+    "tile_crate_0"
+   ],
+   "size": 96
+  },
+  "dirt": {
+   "frames": [
+    "tile_dirt_0"
+   ],
+   "size": 96
+  },
+  "girder": {
+   "frames": [
+    "tile_girder_0"
+   ],
+   "size": 96
+  },
+  "grass": {
+   "frames": [
+    "tile_grass_0"
+   ],
+   "size": 96
+  },
+  "hole": {
+   "frames": [
+    "tile_hole_0"
+   ],
+   "size": 96
+  },
+  "ladder": {
+   "frames": [
+    "tile_ladder_0"
+   ],
+   "size": 96
+  },
+  "platform": {
+   "frames": [
+    "tile_platform_0"
+   ],
+   "size": 96
+  },
+  "spikes": {
+   "frames": [
+    "tile_spikes_0"
+   ],
+   "size": 96
+  },
+  "stone": {
+   "frames": [
+    "tile_stone_0"
+   ],
+   "size": 96
+  },
+  "trunk": {
+   "frames": [
+    "tile_trunk_0"
+   ],
+   "size": 96
+  },
+  "vault": {
+   "frames": [
+    "tile_vault_0"
+   ],
+   "size": 96
+  },
+  "water": {
+   "frames": [
+    "tile_water_0"
+   ],
+   "size": 96
+  }
+ },
+ "turtle": {
+  "cell": [
+   150,
+   100
+  ]
+ },
+ "version": 1785845223
+}

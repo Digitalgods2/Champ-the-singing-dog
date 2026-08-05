@@ -1,0 +1,230 @@
+{
+ "acorn_bounce": {
+  "file": "audio/acorn_bounce.wav",
+  "seconds": 0.042
+ },
+ "bark": {
+  "file": "audio/bark.wav",
+  "seconds": 0.14
+ },
+ "boss_confused": {
+  "file": "audio/boss_confused.wav",
+  "seconds": 0.7
+ },
+ "boss_laugh": {
+  "file": "audio/boss_laugh.wav",
+  "seconds": 0.72
+ },
+ "celebrate": {
+  "file": "audio/celebrate.wav",
+  "seconds": 0.6
+ },
+ "chatter_a": {
+  "file": "audio/chatter_a.wav",
+  "seconds": 0.238
+ },
+ "chatter_b": {
+  "file": "audio/chatter_b.wav",
+  "seconds": 0.178
+ },
+ "cheese_0": {
+  "file": "audio/cheese_0.wav",
+  "seconds": 0.13
+ },
+ "cheese_1": {
+  "file": "audio/cheese_1.wav",
+  "seconds": 0.13
+ },
+ "cheese_2": {
+  "file": "audio/cheese_2.wav",
+  "seconds": 0.13
+ },
+ "cheese_3": {
+  "file": "audio/cheese_3.wav",
+  "seconds": 0.13
+ },
+ "cheese_4": {
+  "file": "audio/cheese_4.wav",
+  "seconds": 0.13
+ },
+ "cheese_5": {
+  "file": "audio/cheese_5.wav",
+  "seconds": 0.13
+ },
+ "cheese_rare": {
+  "file": "audio/cheese_rare.wav",
+  "seconds": 0.36
+ },
+ "climb": {
+  "file": "audio/climb.wav",
+  "seconds": 0.068
+ },
+ "coin": {
+  "file": "audio/coin.wav",
+  "seconds": 0.21
+ },
+ "conveyor": {
+  "file": "audio/conveyor.wav",
+  "seconds": 0.5
+ },
+ "danger": {
+  "file": "audio/danger.wav",
+  "seconds": 0.5
+ },
+ "dig": {
+  "file": "audio/dig.wav",
+  "seconds": 0.18
+ },
+ "distract_bell": {
+  "file": "audio/distract_bell.wav",
+  "seconds": 0.34
+ },
+ "dizzy": {
+  "file": "audio/dizzy.wav",
+  "seconds": 0.6
+ },
+ "door": {
+  "file": "audio/door.wav",
+  "seconds": 0.6
+ },
+ "extra_life": {
+  "file": "audio/extra_life.wav",
+  "seconds": 0.77
+ },
+ "fake_cheese": {
+  "file": "audio/fake_cheese.wav",
+  "seconds": 0.3
+ },
+ "game_over": {
+  "file": "audio/game_over.wav",
+  "seconds": 2.12
+ },
+ "gas": {
+  "file": "audio/gas.wav",
+  "seconds": 0.42
+ },
+ "gas_ready": {
+  "file": "audio/gas_ready.wav",
+  "seconds": 0.15
+ },
+ "gas_upgrade": {
+  "file": "audio/gas_upgrade.wav",
+  "seconds": 0.35
+ },
+ "gorgonzola": {
+  "file": "audio/gorgonzola.wav",
+  "seconds": 0.85
+ },
+ "highscore": {
+  "file": "audio/highscore.wav",
+  "seconds": 1.8
+ },
+ "jet": {
+  "file": "audio/jet.wav",
+  "seconds": 0.75
+ },
+ "jet_empty": {
+  "file": "audio/jet_empty.wav",
+  "seconds": 0.041
+ },
+ "jump": {
+  "file": "audio/jump.wav",
+  "seconds": 0.16
+ },
+ "land": {
+  "file": "audio/land.wav",
+  "seconds": 0.064
+ },
+ "life_lost": {
+  "file": "audio/life_lost.wav",
+  "seconds": 1.2
+ },
+ "menu_blip": {
+  "file": "audio/menu_blip.wav",
+  "seconds": 0.038
+ },
+ "moon_fanfare": {
+  "file": "audio/moon_fanfare.wav",
+  "seconds": 1.81
+ },
+ "pause": {
+  "file": "audio/pause.wav",
+  "seconds": 0.19
+ },
+ "sing_0": {
+  "file": "audio/sing_0.wav",
+  "seconds": 0.34
+ },
+ "sing_1": {
+  "file": "audio/sing_1.wav",
+  "seconds": 0.34
+ },
+ "sing_2": {
+  "file": "audio/sing_2.wav",
+  "seconds": 0.34
+ },
+ "sing_3": {
+  "file": "audio/sing_3.wav",
+  "seconds": 0.34
+ },
+ "sing_4": {
+  "file": "audio/sing_4.wav",
+  "seconds": 0.34
+ },
+ "sing_5": {
+  "file": "audio/sing_5.wav",
+  "seconds": 0.34
+ },
+ "sing_6": {
+  "file": "audio/sing_6.wav",
+  "seconds": 0.34
+ },
+ "sing_7": {
+  "file": "audio/sing_7.wav",
+  "seconds": 0.34
+ },
+ "slide": {
+  "file": "audio/slide.wav",
+  "seconds": 0.4
+ },
+ "sniff": {
+  "file": "audio/sniff.wav",
+  "seconds": 0.16
+ },
+ "splash": {
+  "file": "audio/splash.wav",
+  "seconds": 0.35
+ },
+ "squirrel_defeat": {
+  "file": "audio/squirrel_defeat.wav",
+  "seconds": 0.409
+ },
+ "stage_clear": {
+  "file": "audio/stage_clear.wav",
+  "seconds": 1.29
+ },
+ "stage_start": {
+  "file": "audio/stage_start.wav",
+  "seconds": 0.82
+ },
+ "steal_warning": {
+  "file": "audio/steal_warning.wav",
+  "seconds": 0.27
+ },
+ "step_a": {
+  "file": "audio/step_a.wav",
+  "seconds": 0.038
+ },
+ "step_b": {
+  "file": "audio/step_b.wav",
+  "seconds": 0.036
+ },
+ "switch": {
+  "file": "audio/switch.wav",
+  "seconds": 0.034
+ },
+ "vault_open": {
+  "file": "audio/vault_open.wav",
+  "seconds": 1.14
+ }
+}

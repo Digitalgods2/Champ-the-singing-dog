@@ -1,0 +1,10 @@
+# Electron packaging
+node_modules/
+dist/
+
+# Generated asset bundle for file:// play -- rebuilt by tools/bundle_assets.py
+assets/bundle.js
+
+# Python
+__pycache__/
+*.pyc
