@@ -16,7 +16,7 @@ import random
 from typing import Dict, List, Tuple
 
 from veclib import (Canvas, arc_spine, blob_pts, capsule_pts, ellipse_pts,
-                    shade, tapered_pts, transform)
+                    shade, transform)
 
 DEG = math.pi / 180.0
 OUT = "#130E1E"
@@ -41,12 +41,22 @@ CHEESE_TOP = "#FFECA0"
 CHEESE_SH = "#D08C00"
 CHEESE_HOLE = "#C07E00"
 
+# Red cheddar -- the jet fuel. Deliberately orange-red rather than yellow so it
+# is never mistaken for the ordinary cheese at a glance, and it matches the red
+# glow and the red jet flame.
+CHEDDAR_BODY = "#D2440F"
+CHEDDAR_TOP = "#FFA357"
+CHEDDAR_CUT = "#FFB877"
+CHEDDAR_SH = "#7C2606"
+CHEDDAR_HOLE = "#8A2F0A"
 
-def _holes(c: Canvas, mask, spots: List[Tuple[float, float, float]]) -> None:
+
+def _holes(c: Canvas, mask, spots: List[Tuple[float, float, float]],
+           col: str = CHEESE_HOLE) -> None:
     for (x, y, r) in spots:
-        c.clip_shade(mask, ellipse_pts(x, y, r, r), CHEESE_HOLE, 1.0)
+        c.clip_shade(mask, ellipse_pts(x, y, r, r), col, 1.0)
         c.clip_shade(mask, ellipse_pts(x, y - r * 0.3, r * 0.8, r * 0.5),
-                     shade(CHEESE_HOLE, -0.3), 0.7)
+                     shade(col, -0.3), 0.7)
 
 
 def draw_cheese(kind: str, phase: int = 0) -> Canvas:
@@ -138,30 +148,21 @@ def draw_cheese(kind: str, phase: int = 0) -> Canvas:
         # a chunky wedge with a visible cut face, not a flat card
         face = [(cx - 34, cy + 20), (cx - 28, cy - 20), (cx + 30, cy - 14),
                 (cx + 26, cy + 26)]
-        m = c.part(face, "#F0E2CC", OUT, 4.5, top="#FFF8EC")
-        c.inner_shadow(m, "#9C8C74", 4, 6, 0.55)
+        m = c.part(face, CHEDDAR_BODY, OUT, 4.5, top=CHEDDAR_TOP)
+        c.inner_shadow(m, CHEDDAR_SH, 4, 6, 0.55)
 
-        # bold blue-red marbling -- the giveaway that this is the strong stuff
-        rnd2 = random.Random(11)
-        veins = [((-26, 6), (-6, -12), (14, 4), (28, -6)),
-                 ((-30, -6), (-10, 10), (10, 18), (26, 12)),
-                 ((-16, -16), (0, -2), (16, -16), None),
-                 ((-20, 18), (2, 22), (22, 16), None)]
-        for i, v in enumerate(veins):
-            pts = [(cx + p[0], cy + p[1]) for p in v if p]
-            col = ["#C4304A", "#7A3A8A", "#E24A5A", "#8A3A6A"][i % 4]
-            c.clip_shade(m, tapered_pts(pts, [4.5, 6.0, 4.5, 3.0][:len(pts)]), col, 1.0)
-            c.clip_shade(m, tapered_pts(pts, [2.0, 2.6, 2.0, 1.4][:len(pts)]),
-                         shade(col, 0.35), 0.8)
-
-        _holes(c, m, [(cx - 12, cy + 10, 4.5), (cx + 14, cy + 2, 3.4)])
-        c.rim_light(m, "#FFFFFF", -4, -5, 0.8)
+        _holes(c, m, [(cx - 12, cy + 10, 4.5), (cx + 14, cy + 2, 3.4)],
+               col=CHEDDAR_HOLE)
+        # A warm rim rather than the white one the pale cheeses use: pure white
+        # on a saturated body reads as a painted frame, not a highlight.
+        c.rim_light(m, CHEDDAR_CUT, -3, -4, 0.55)
 
         # heat shimmer so it reads as fuel rather than food
         for i in range(4):
             a = (phase * 30 + i * 90) * DEG
             sx, sy = cx + math.cos(a) * 42, cy + math.sin(a) * 36
-            c.part(ellipse_pts(sx, sy, 4.5, 4.5), "#FF7A18", None, 0)
+            # gold sparks -- orange ones vanished against the new orange body
+            c.part(ellipse_pts(sx, sy, 4.5, 4.5), "#FFC24A", None, 0)
 
     elif kind == "moon":
         c.glow(ellipse_pts(cx, cy, 62, 62), spec["glow"], 26, 0.7 * puls)
