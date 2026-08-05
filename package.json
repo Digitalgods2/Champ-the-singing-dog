@@ -77,7 +77,10 @@
       ],
       "category": "public.app-category.games",
       "artifactName": "CHAMP-${version}-${arch}.${ext}",
-      "identity": null,
+      "identity": "-",
+      "hardenedRuntime": true,
+      "entitlements": "build/entitlements.mac.plist",
+      "entitlementsInherit": "build/entitlements.mac.plist",
       "gatekeeperAssess": false
     },
     "dmg": {

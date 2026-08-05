@@ -118,8 +118,25 @@ anything un-notarised. Removing the quarantine attribute is the standard
 workaround. Doing it properly costs $99/yr for an Apple Developer ID; Windows
 Authenticode certificates are a few hundred a year.
 
-The build is still ad-hoc signed (`identity: null`), which is not the same as
-notarised but *is* required for the app to launch on Apple Silicon at all.
+The macOS build **is** ad-hoc signed, via `"identity": "-"`. That matters more
+than it sounds. With `"identity": null` electron-builder skips signing entirely
+and the bundle ends up with no sealed resources and the wrong identifier:
+
+```
+Identifier=Electron          Sealed Resources=none
+codesign --verify --strict:  code object is not signed at all
+spctl -a:                    rejected — source=no usable signature
+```
+
+In that state `xattr -dr com.apple.quarantine` does not reliably rescue it. With
+ad-hoc signing the bundle verifies (`Identifier=com.digitalgods.champ`, sealed
+resources v2), Gatekeeper still declines to *assess* it — ad-hoc is not a trusted
+authority — but removing the quarantine attribute then works, which is what the
+table above depends on.
+
+`build/entitlements.mac.plist` goes with it: ad-hoc signing under the hardened
+runtime trips library validation, and V8 needs JIT permissions. Verified end to
+end on an M-series Mac — quarantine applied, workaround applied, app launched.
 
 ### Icons
 
