@@ -46,7 +46,7 @@ CH.Game = (function () {
 
   Game.prototype.startGame = function () {
     if (this.credits <= 0) return;
-    CH.audio.stopTrack();
+    CH.audio.stopMusic();
     this.credits--;
     this.score = new CH.scoring.Score();
     this.stageIndex = 0;
@@ -64,6 +64,7 @@ CH.Game = (function () {
     CH.world = this.world;
     this.readyT = 1.6;
     this.setState('ready');
+    this.startGameplayAudio();
   };
 
   Game.prototype.nextStage = function () {
@@ -105,6 +106,20 @@ CH.Game = (function () {
     if (CH.audio.trackPlaying() === 'demo') return true;
     if (CH.audio.playTrack('demo', { loop: true, volume: 0.8 })) return true;
     CH.audio.playMusic('stage', 1);      // fall back to the sequenced theme
+    return false;
+  };
+
+  /**
+   * Keep the supplied gameplay song running through every stage. Calls are
+   * idempotent, so entering play after READY does not restart a track that is
+   * already running. The generated stage themes remain a safe fallback.
+   */
+  Game.prototype.startGameplayAudio = function () {
+    if (!CH.audio.isReady()) return false;
+    CH.audio.resume();
+    if (CH.audio.trackPlaying() === 'gameplay') return true;
+    if (CH.audio.playTrack('gameplay', { loop: true, volume: 0.8 })) return true;
+    if (this.world) CH.audio.playMusic(this.world.def.music, 1);
     return false;
   };
 
@@ -233,7 +248,7 @@ CH.Game = (function () {
     this.world.champ.anim.update(dt);
     if (this.readyT <= 0) {
       this.setState('play');
-      CH.audio.playMusic(this.world.def.music, 1);
+      this.startGameplayAudio();
     }
   };
 
@@ -255,7 +270,7 @@ CH.Game = (function () {
   Game.prototype.updatePause = function (dt, input) {
     if (input.pressed('start')) {
       this.setState('play');
-      CH.audio.playMusic(this.world.def.music, 1);
+      this.startGameplayAudio();
     }
     if (input.pressed('restart')) {
       this.setState('gameover');

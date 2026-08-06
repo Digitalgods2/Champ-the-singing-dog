@@ -1,9 +1,8 @@
-/* audio.js -- sound effect playback plus a live music sequencer.
+/* audio.js -- sound effect playback plus streamed and sequenced music.
  *
- * Sound effects are decoded WAV files (see tools/gen_audio.py). Music is
- * sequenced here in real time with oscillators instead of being baked, so
- * stage and boss themes loop seamlessly and can change tempo as the timer
- * runs down without any streaming or crossfade seams.
+ * Sound effects are decoded WAV files (see tools/gen_audio.py). The supplied
+ * demo and gameplay themes are decoded MP3s; generated chip themes remain as
+ * a fallback if one of those files cannot be loaded.
  *
  * Browsers require a user gesture before audio starts, so everything is
  * created lazily on the first unlock() call.
@@ -20,7 +19,7 @@ CH.audio = (function () {
   let ready = false;
   let muted = false;
   let volume = 0.7;
-  let mp3Src = null;         // AudioBufferSourceNode for a streamed music file
+  let mp3Src = null;         // AudioBufferSourceNode for a decoded music file
   let mp3Key = null;
   let mp3Gain = null;
   const playing = {};        // name -> last start time, for rate-limiting
@@ -188,8 +187,9 @@ CH.audio = (function () {
     if (!ready) return;
     const track = TRACKS[name];
     if (!track) return;
+    stopTrack();
     if (music && music.name === name) { music.rate = rate || 1; return; }
-    stopMusic();
+    stopSequencer();
     music = { name: name, track: track, bpm: track.bpm, rate: rate || 1 };
     step = 0;
     nextNoteTime = ctx.currentTime + 0.05;
@@ -198,14 +198,21 @@ CH.audio = (function () {
 
   function setMusicRate(rate) { if (music) music.rate = rate; }
 
-  function stopMusic() {
+  function stopSequencer() {
     if (musicTimer) { clearInterval(musicTimer); musicTimer = null; }
     music = null;
   }
 
+  /** Stop whichever kind of music is active. Sound effects are unaffected. */
+  function stopMusic() {
+    stopSequencer();
+    stopTrack();
+  }
+
   /**
    * Play a decoded music file (as opposed to the sequenced chip themes).
-   * Used for the demo track. Loops by default and replaces any current track.
+   * Used for the demo and gameplay tracks. Loops by default and replaces any
+   * current sequenced or decoded track.
    */
   function playTrack(key, opts) {
     if (!ready) return false;
@@ -214,7 +221,7 @@ CH.audio = (function () {
     stopTrack();
     const buf = CH.assets.music(key);
     if (!buf) return false;
-    stopMusic();                                       // silence the sequencer
+    stopSequencer();                                   // silence the chip fallback
     mp3Src = ctx.createBufferSource();
     mp3Src.buffer = buf;
     mp3Src.loop = opts.loop !== false;

@@ -404,7 +404,7 @@ CH.World = (function () {
 
   World.prototype.onPerformanceEnd = function () {
     this.performance = null;
-    CH.audio.playMusic(this.def.music, 1);
+    this.game.startGameplayAudio();
   };
 
   // --- update ---------------------------------------------------------------

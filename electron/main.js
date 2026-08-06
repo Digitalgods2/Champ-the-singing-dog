@@ -195,16 +195,28 @@ function smokeTest(win) {
       // actually running -- that is where the demo music plays, and music is
       // the thing the autoplay switch exists to fix.
       setTimeout(function () {
-        win.webContents.executeJavaScript(PROBE, true).then(function (final) {
-          console.log('SMOKE ' + JSON.stringify({
-            ok: !!(final && !final.error &&
-                   final.badCheese && final.badCheese.length === 0),
-            bootMs: waited,
-            report: final,
-            errors: errors.slice(0, 10)
-          }));
-          app.exit(final && !final.error &&
-                   final.badCheese && final.badCheese.length === 0 ? 0 : 1);
+        win.webContents.executeJavaScript(PROBE, true).then(function (attract) {
+          return win.webContents.executeJavaScript(`(function () {
+            CH.game.credits = Math.max(1, CH.game.credits);
+            CH.game.startGame();
+            return CH.audio.trackPlaying();
+          })()`, true).then(function (gameplayTrack) {
+            const final = Object.assign({}, attract, {
+              demoMusicTrack: attract && attract.musicTrack,
+              gameplayMusicTrack: gameplayTrack
+            });
+            const ok = !!(final && !final.error &&
+                          final.badCheese && final.badCheese.length === 0 &&
+                          final.demoMusicTrack === 'demo' &&
+                          final.gameplayMusicTrack === 'gameplay');
+            console.log('SMOKE ' + JSON.stringify({
+              ok: ok,
+              bootMs: waited,
+              report: final,
+              errors: errors.slice(0, 10)
+            }));
+            app.exit(ok ? 0 : 1);
+          });
         });
       }, 15000);
     }).catch(function (e) {

@@ -74,6 +74,7 @@
       CH.audio.resume();
       if (!game) return;
       if (game.state === 'attract') game.startDemoAudio();
+      else if (game.state === 'ready' || game.state === 'play') game.startGameplayAudio();
       else if (first && game.state === 'coin') CH.audio.play('menu_blip');
     });
   }
@@ -135,8 +136,8 @@
   // Pause the music when the tab loses focus so it does not play unattended.
   document.addEventListener('visibilitychange', function () {
     if (document.hidden) CH.audio.stopMusic();
-    else if (game && game.state === 'play' && game.world) {
-      CH.audio.playMusic(game.world.def.music, 1);
+    else if (game && (game.state === 'ready' || game.state === 'play') && game.world) {
+      game.startGameplayAudio();
     }
   });
 })();

@@ -18,7 +18,10 @@ CH.assets = (function () {
 
   // Hand-supplied music that lives at the top of assets/, as opposed to the
   // generated WAV effects. Add a file here and it is loaded on boot.
-  const MUSIC = { demo: 'demo-theme.mp3' };
+  const MUSIC = {
+    demo: 'demo-theme.mp3',
+    gameplay: 'game-theme.mp3'
+  };
 
   const images = {};        // path -> HTMLImageElement
   const sounds = {};        // name -> AudioBuffer
