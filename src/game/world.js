@@ -293,7 +293,7 @@ CH.World = (function () {
         c.hidden = false; n++;
       }
     });
-    if (n) { this.message('CHEESE DETECTED!'); CH.audio.play('sniff'); }
+    if (n) this.message('CHEESE DETECTED!');
     return n;
   };
 
