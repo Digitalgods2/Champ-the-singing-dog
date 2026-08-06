@@ -580,7 +580,7 @@ ANIMATIONS: Dict[str, Dict] = {
     "idle":       {"frames": _idle_cycle(),       "fps": 5,  "loop": True},
     "walk":       {"frames": _walk_cycle(),       "fps": 8,  "loop": True},
     "run":        {"frames": _run_cycle(),        "fps": 14, "loop": True},
-    "sniff":      {"frames": _sniff_cycle(),      "fps": 7,  "loop": True},
+    "sniff":      {"frames": _sniff_cycle(),      "fps": 4,  "loop": True},
     "bark":       {"frames": _bark_cycle(),       "fps": 12, "loop": False},
     "jump":       {"frames": _jump_frames(),      "fps": 10, "loop": False},
     "dig":        {"frames": _dig_cycle(),        "fps": 10, "loop": True},

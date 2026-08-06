@@ -168,7 +168,7 @@
     "loop": true
    },
    "sniff": {
-    "fps": 7,
+    "fps": 4,
     "frames": [
      "champ_sniff_0",
      "champ_sniff_1",
@@ -438,7 +438,7 @@
       "loop": true
      },
      "run": {
-      "fps": 14,
+      "fps": 8,
       "frames": [
        "sq_decoy_run_0",
        "sq_decoy_run_1",
@@ -517,7 +517,7 @@
       "loop": true
      },
      "run": {
-      "fps": 14,
+      "fps": 8,
       "frames": [
        "sq_foreman_run_0",
        "sq_foreman_run_1",
@@ -604,7 +604,7 @@
       "loop": true
      },
      "run": {
-      "fps": 14,
+      "fps": 8,
       "frames": [
        "sq_glider_run_0",
        "sq_glider_run_1",
@@ -683,7 +683,7 @@
       "loop": true
      },
      "run": {
-      "fps": 14,
+      "fps": 8,
       "frames": [
        "sq_goldtail_run_0",
        "sq_goldtail_run_1",
@@ -762,7 +762,7 @@
       "loop": true
      },
      "run": {
-      "fps": 14,
+      "fps": 8,
       "frames": [
        "sq_sneaky_run_0",
        "sq_sneaky_run_1",
@@ -841,7 +841,7 @@
       "loop": true
      },
      "run": {
-      "fps": 14,
+      "fps": 8,
       "frames": [
        "sq_tosser_run_0",
        "sq_tosser_run_1",
@@ -920,7 +920,7 @@
       "loop": true
      },
      "run": {
-      "fps": 14,
+      "fps": 8,
       "frames": [
        "sq_tunnel_run_0",
        "sq_tunnel_run_1",
@@ -3263,5 +3263,5 @@
    100
   ]
  },
- "version": 1785917924
+ "version": 1786050033
 }

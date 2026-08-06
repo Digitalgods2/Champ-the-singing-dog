@@ -222,7 +222,7 @@ SQ_ANIMS: Dict[str, Dict] = {
         dict(tail=(210, 74), eyes="shifty", head_dx=-4),
         dict(tail=(224, 62), eyes="shifty", head_dx=4, body_dy=-2),
     ]},
-    "run": {"fps": 14, "loop": True, "frames": [
+    "run": {"fps": 8, "loop": True, "frames": [
         dict(legs=(-34, 10, 30, 40), arms=(-30, 40), tail=(228, 58),
              body_dy=-4, squash=-0.08, eyes="wide"),
         dict(legs=(-10, 24, 6, 22), arms=(-10, 20), tail=(218, 66),
