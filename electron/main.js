@@ -160,6 +160,7 @@ function smokeTest(win) {
       // where a half-finished rename shows up instead of as an invisible sprite
       // three stages in.
       const badCheese = [];
+      const badRewards = [];
       CH.levels.STAGES.forEach(function (st, i) {
         (st.cheese || []).forEach(function (c) {
           const a = CH.assets.anims('cheese')[c.t];
@@ -167,11 +168,33 @@ function smokeTest(win) {
             badCheese.push('stage' + (i + 1) + ':' + c.t);
           }
         });
+
+        // Progress rewards are data-driven. Invalid or unreachable thresholds
+        // would silently deny a promised life/time bonus, so fail the build.
+        const total = (st.cheese || []).filter(function (c) { return c.t !== 'fake'; }).length;
+        const rewards = st.rewards || {};
+        let previous = 0;
+        (rewards.livesAt || []).forEach(function (at) {
+          if (!Number.isInteger(at) || at <= previous || at > total) {
+            badRewards.push('stage' + (i + 1) + ':life@' + at);
+          }
+          previous = at;
+        });
+        previous = 0;
+        (rewards.timeAt || []).forEach(function (reward) {
+          if (!reward || !Number.isInteger(reward.cheese) || reward.cheese <= previous ||
+              reward.cheese > total || !Number.isFinite(reward.seconds) || reward.seconds <= 0) {
+            badRewards.push('stage' + (i + 1) + ':time@' +
+                            (reward ? reward.cheese : '?'));
+          }
+          previous = reward && reward.cheese || previous;
+        });
       });
 
       return {
         state: CH.game.state,
         badCheese: badCheese,
+        badRewards: badRewards,
         cheeseTypes: Object.keys(CH.assets.anims('cheese')).length,
         sheets: Object.keys(m.sheets).length,
         backgrounds: (m.backgrounds || []).length,
@@ -207,6 +230,7 @@ function smokeTest(win) {
             });
             const ok = !!(final && !final.error &&
                           final.badCheese && final.badCheese.length === 0 &&
+                          final.badRewards && final.badRewards.length === 0 &&
                           final.demoMusicTrack === 'demo' &&
                           final.gameplayMusicTrack === 'gameplay');
             console.log('SMOKE ' + JSON.stringify({

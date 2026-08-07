@@ -381,6 +381,24 @@ skipped with Enter, so repeats never slow the pace.
 | 7 | Cheese Factory Panic | Conveyors, disposal chutes, machinery, switch wars |
 | 8 | The Great Moon-Cheese Vault | Multi-level fortress, The Great Nutbrain |
 
+### Progress rewards
+
+Champ earns lives by personally collecting cheese. Cheese stolen or destroyed
+can still resolve the stage, but does not advance these rewards. Progress and
+claimed rewards survive a lost life, so a respawn never erases the work already
+done.
+
+| Stage | Extra-life milestones | Time extensions |
+|---|---:|---:|
+| 1 | 8 cheese | - |
+| 2 | 9 cheese | - |
+| 3 | 8 cheese | - |
+| 4 | 8 cheese | - |
+| 5 | 6 cheese | +10s at 4 cheese |
+| 6 | 6 cheese | +10s at 3 and 7 cheese |
+| 7 | 6 and 9 cheese | +15s at 4 and 8 cheese |
+| 8 | 4 and 8 cheese | +20s at 3 and 6 cheese |
+
 Clearing Stage 8 loops back to Stage 1 with faster squirrels, extra fake
 cheese, a shorter timer, and a higher score multiplier (×2, ×3, …).
 
@@ -442,7 +460,8 @@ and 25 per second left on the clock.
 (−100), a performance interrupted (−300), cheese lost down a disposal chute
 (−400). Score never drops below zero.
 
-**Extra life** every 50,000 points.
+**Extra life** every 50,000 points, plus the stage-specific cheese milestones
+listed above. Later stages also award extended play as cheese is secured.
 
 Three lives. A life is lost to a pit, water, spikes, a crushing hazard, the
 timer running out, or having all three nerve pips knocked out. Collected cheese

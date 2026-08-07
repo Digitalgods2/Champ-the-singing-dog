@@ -5,6 +5,12 @@ dist/
 # Generated asset bundle for file:// play -- rebuilt by tools/bundle_assets.py
 assets/bundle.js
 
+# Local source drops and generated gameplay recordings
+/Game.mp3
+/g1.mp3
+/g2.mp3
+/output/
+
 # Python
 __pycache__/
 *.pyc

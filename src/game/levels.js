@@ -18,6 +18,7 @@ CH.levels = (function () {
       name: 'CHEDDAR TRAIL',
       hint: 'CHAMP SMELLS CHEDDAR!',
       backdrop: 0, music: 'stage', time: 100,
+      rewards: { livesAt: [8], timeAt: [] },
       start: { col: 1, row: 8 },
       map: [
         '                    ',
@@ -52,6 +53,7 @@ CH.levels = (function () {
       name: 'TURTLE CREEK',
       hint: 'TURTLE KNOWS A SHORTCUT.',
       backdrop: 1, music: 'stage', time: 110,
+      rewards: { livesAt: [9], timeAt: [] },
       start: { col: 1, row: 8 },
       map: [
         '                    ',
@@ -92,6 +94,7 @@ CH.levels = (function () {
       name: 'LLAMA LOOKOUT',
       hint: 'LLAMA HAS VISUAL CONFIRMATION.',
       backdrop: 2, music: 'stage', time: 115,
+      rewards: { livesAt: [8], timeAt: [] },
       start: { col: 1, row: 8 },
       map: [
         '                    ',
@@ -128,6 +131,7 @@ CH.levels = (function () {
       name: 'THE STAIRWAY SCRAMBLE',
       hint: 'FOREMAN SQUIRREL AT WORK.',
       backdrop: 3, music: 'factory', time: 120,
+      rewards: { livesAt: [8], timeAt: [] },
       start: { col: 1, row: 8 },
       map: [
         '                    ',
@@ -167,6 +171,7 @@ CH.levels = (function () {
       name: 'FOREST OF FALSE CHEESE',
       hint: 'THAT WAS NOT CHEESE.',
       backdrop: 4, music: 'stage', time: 120,
+      rewards: { livesAt: [6], timeAt: [{ cheese: 4, seconds: 10 }] },
       start: { col: 1, row: 8 },
       map: [
         '                    ',
@@ -206,6 +211,10 @@ CH.levels = (function () {
       name: 'THE UNDERGROUND BURROWS',
       hint: 'TUNNEL SQUIRRELS BELOW.',
       backdrop: 5, music: 'stage', time: 125,
+      rewards: {
+        livesAt: [6],
+        timeAt: [{ cheese: 3, seconds: 10 }, { cheese: 7, seconds: 10 }]
+      },
       start: { col: 1, row: 8 },
       map: [
         'GGGGGGGGGGGGGGGGGGGG',
@@ -241,6 +250,10 @@ CH.levels = (function () {
       name: 'CHEESE FACTORY PANIC',
       hint: 'SAVE THE CHEESE!',
       backdrop: 6, music: 'factory', time: 130,
+      rewards: {
+        livesAt: [6, 9],
+        timeAt: [{ cheese: 4, seconds: 15 }, { cheese: 8, seconds: 15 }]
+      },
       start: { col: 1, row: 8 },
       map: [
         '                    ',
@@ -282,6 +295,10 @@ CH.levels = (function () {
       name: 'THE GREAT MOON-CHEESE VAULT',
       hint: 'NUTBRAIN GUARDS THE MOON CHEESE.',
       backdrop: 7, music: 'boss', time: 180, boss: true,
+      rewards: {
+        livesAt: [4, 8],
+        timeAt: [{ cheese: 3, seconds: 20 }, { cheese: 6, seconds: 20 }]
+      },
       start: { col: 1, row: 8 },
       map: [
         '        VVVV        ',

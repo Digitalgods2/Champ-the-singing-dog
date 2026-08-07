@@ -43,11 +43,17 @@ CH.scoring = (function () {
     this.value += gained;
     while (this.value >= this.nextExtra) {
       this.nextExtra += EXTRA_LIFE_EVERY;
-      this.lives++;
-      CH.audio.play('extra_life');
+      this.gainLife();
       if (CH.world) CH.world.message('EXTRA LIFE!');
     }
     return gained;
+  };
+
+  /** Award a life from either score or a stage-progress milestone. */
+  Score.prototype.gainLife = function () {
+    this.lives++;
+    CH.audio.play('extra_life');
+    return this.lives;
   };
 
   /** Subtract points, never below zero. */

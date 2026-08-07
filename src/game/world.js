@@ -54,6 +54,16 @@ CH.World = (function () {
     this.secretsFound = 0;
     this.startTime = this.time;
 
+    // Rewards advance only when Champ personally secures cheese. Their state
+    // lives on the World so it survives respawns and cannot be claimed twice.
+    const rewards = this.def.rewards || {};
+    this.lifeMilestones = (rewards.livesAt || []).slice();
+    this.timeMilestones = (rewards.timeAt || []).map(function (r) {
+      return { cheese: r.cheese, seconds: r.seconds };
+    });
+    this.lifeMilestoneIndex = 0;
+    this.timeMilestoneIndex = 0;
+
     this.build();
   }
 
@@ -104,6 +114,7 @@ CH.World = (function () {
 
     CH.audio.play('stage_start');
     this.message(d.hint || 'READY');
+    this.announceProgressRewards();
   };
 
   World.prototype.spawnSquirrel = function (spec) {
@@ -130,6 +141,39 @@ CH.World = (function () {
     const lost = this.game.score.penalise(points);
     if (x !== undefined && lost > 0) this.particles.text(x, y, '-' + lost, '#F03028');
     if (label) this.message(label);
+  };
+
+  /** Tell the player what can be earned before the action begins. */
+  World.prototype.announceProgressRewards = function () {
+    if (this.lifeMilestones.length) {
+      this.message('1UP AT ' + this.lifeMilestones.join(' / ') + ' CHEESE', 3.4);
+    }
+    if (this.timeMilestones.length) {
+      this.message('COLLECT CHEESE FOR EXTRA TIME', 3.4);
+    }
+  };
+
+  /** Grant every newly crossed cheese-progress milestone exactly once. */
+  World.prototype.checkProgressRewards = function (c) {
+    while (this.lifeMilestoneIndex < this.lifeMilestones.length &&
+           this.collectedCheese >= this.lifeMilestones[this.lifeMilestoneIndex]) {
+      this.lifeMilestoneIndex++;
+      this.game.score.gainLife();
+      this.particles.text(c.x, c.y - 70, '1UP', '#46D83C');
+      this.message('EXTRA LIFE EARNED!', 3.0);
+      CH.render.flash('#46D83C', 0.25);
+    }
+
+    while (this.timeMilestoneIndex < this.timeMilestones.length &&
+           this.collectedCheese >= this.timeMilestones[this.timeMilestoneIndex].cheese) {
+      const reward = this.timeMilestones[this.timeMilestoneIndex++];
+      this.time += reward.seconds;
+      this.startTime += reward.seconds;
+      this.particles.text(c.x, c.y - 110, '+' + reward.seconds + ' SEC', '#5CE8FF');
+      this.message('EXTENDED PLAY +' + reward.seconds + '!', 3.0);
+      CH.audio.play('stage_start', { volume: 0.75 });
+      CH.render.flash('#5CE8FF', 0.2);
+    }
   };
 
   // --- cheese events --------------------------------------------------------
@@ -183,6 +227,7 @@ CH.World = (function () {
       this.message('MOON CHEESE SECURED!');
       CH.audio.play('moon_fanfare');
     }
+    this.checkProgressRewards(c);
   };
 
   World.prototype.squirrelSteals = function (sq, c) {
