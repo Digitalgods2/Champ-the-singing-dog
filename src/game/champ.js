@@ -1,6 +1,6 @@
 /* champ.js -- the player character.
  *
- * Handles movement, ladders, the gas-cloud attack, the sniff/bark interaction,
+ * Handles movement, ladders, the gas-cloud attack, the silent sniff interaction,
  * Super Sniffer mode, and the nose meter that pulses faster as cheese gets
  * closer.
  *
@@ -59,7 +59,7 @@ CH.Champ = (function () {
     this.superSniffer = 0;
     this.distracted = 0;
     this.dizzy = 0;
-    this.actionLock = 0;      // brief animation lock for bark/gas/eat
+    this.actionLock = 0;      // brief animation lock for sniff/gas/eat
     this.state = 'idle';
     this.nosePulse = 0;
     this.noseHeat = 0;        // 0..1, how close the nearest cheese is
@@ -244,7 +244,7 @@ CH.Champ = (function () {
 
     if (input.pressed('act')) {
       if (down && this.grounded) this.startDig();
-      else this.barkOrSniff();
+      else this.sniff();
     }
 
     if (this.digTimer > 0) {
@@ -292,7 +292,7 @@ CH.Champ = (function () {
   };
 
   Champ.prototype.chooseAnim = function () {
-    if (this.actionLock > 0 && (this.state === 'bark' || this.state === 'gas' ||
+    if (this.actionLock > 0 && (this.state === 'sniff' || this.state === 'gas' ||
                                 this.state === 'hurt' || this.state === 'eat')) {
       this.anim.play(this.state);
       return;
@@ -403,12 +403,11 @@ CH.Champ = (function () {
     CH.audio.play('jet');
   };
 
-  Champ.prototype.barkOrSniff = function () {
+  Champ.prototype.sniff = function () {
     this.actionLock = 0.3;
-    this.state = 'bark';
-    this.anim.play('bark', true);
-    CH.audio.play('bark');
-    this.world.onBark(this);
+    this.state = 'sniff';
+    this.anim.play('sniff', true);
+    this.world.onSniff(this);
   };
 
   Champ.prototype.startDig = function () {

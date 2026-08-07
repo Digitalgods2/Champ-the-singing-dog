@@ -39,6 +39,19 @@ CH.Squirrel = (function () {
     this.holes = spec.holes || null;
     this.home = { x: this.x, y: this.y };
 
+    // Squirrels sharing a platform tier should move like a group with rhythm,
+    // not like duplicate sprites. The first hops immediately; each tier-mate
+    // waits another quarter-beat before taking the same obstacle.
+    this.spawnRow = spec.row;
+    let tierOrder = 0;
+    for (let i = 0; i < world.squirrels.length; i++) {
+      if (world.squirrels[i].spawnRow === this.spawnRow) tierOrder++;
+    }
+    this.hopDelay = (tierOrder % 3) * 0.24;
+    this.hopQueued = false;
+    this.hopTimer = 0;
+    this.hopVelocity = 0;
+
     this.state = 'idle';
     this.timer = 0;
     this.stunTimer = 0;
@@ -92,6 +105,7 @@ CH.Squirrel = (function () {
     const champ = world.champ;
 
     if (this.freezeTimer > 0) {
+      clearQueuedHop(this);
       this.freezeTimer -= dt;
       this.vx = 0;
       this.anim.play('stun');
@@ -100,6 +114,7 @@ CH.Squirrel = (function () {
       return;
     }
     if (this.stunTimer > 0) {
+      clearQueuedHop(this);
       this.stunTimer -= dt;
       this.vx = U.approach(this.vx, 0, 900 * dt);
       this.anim.play('stun');
@@ -159,7 +174,34 @@ CH.Squirrel = (function () {
 
   // --- shared helpers -------------------------------------------------------
 
+  function clearQueuedHop(self) {
+    self.hopQueued = false;
+    self.hopTimer = 0;
+    self.hopVelocity = 0;
+  }
+
+  function hopWithPhase(self, velocity, dt) {
+    if (!self.hopQueued) {
+      self.hopQueued = true;
+      self.hopTimer = self.hopDelay;
+      self.hopVelocity = velocity;
+    }
+
+    self.hopTimer -= dt;
+    if (self.hopTimer > 0) {
+      self.vx = 0;
+      return;
+    }
+
+    if (self.grounded) {
+      self.vy = self.hopVelocity;
+      self.grounded = false;
+    }
+    clearQueuedHop(self);
+  }
+
   function patrolStep(self, dt) {
+    clearQueuedHop(self);
     if (!self.patrol) {
       // wander around home, turning at ledges and walls
       if (self.vx === 0) self.vx = self.facing * self.speed * 0.5;
@@ -194,12 +236,20 @@ CH.Squirrel = (function () {
   function chase(self, tx, dt) {
     const dir = U.sign(tx - self.centerX());
     self.vx = dir * self.speed;
-    // hop over walls and up to ledges
-    if (self.grounded && self.hitWall) self.vy = -900;
-    if (self.grounded && CH.physics.ledgeAhead(self, self.world.grid, dir) &&
-        Math.abs(tx - self.centerX()) > 60) {
-      self.vy = -860;
+
+    if (self.hopQueued) {
+      hopWithPhase(self, self.hopVelocity, dt);
+      return;
     }
+
+    // hop over walls and up to ledges
+    if (!self.grounded) return;
+    if (self.hitWall) {
+      hopWithPhase(self, -900, dt);
+      return;
+    }
+    if (CH.physics.ledgeAhead(self, self.world.grid, dir) &&
+        Math.abs(tx - self.centerX()) > 60) hopWithPhase(self, -860, dt);
   }
 
   function nearestHole(self) {

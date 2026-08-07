@@ -299,8 +299,8 @@ CH.World = (function () {
     this.cheese.push(new CH.Cheese(this, { t: 'fake', col: col, row: row }));
   };
 
-  /** A bark reveals fakes and lying signs nearby, and breaks distractions. */
-  World.prototype.onBark = function (champ) {
+  /** A sniff reveals fakes and lying signs nearby, and breaks distractions. */
+  World.prototype.onSniff = function (champ) {
     const R = 420;
     let found = 0;
     this.cheese.forEach(function (c) {

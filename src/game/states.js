@@ -539,7 +539,7 @@ CH.Game = (function () {
       ['Z', 'Gas cloud  -  fires BEHIND you'],
       ['J', 'AUTO-AIM gas  -  turns to face the enemy'],
       ['V  or  L', 'JET BLAST  -  needs red cheddar'],
-      ['X  or  K', 'Sniff / bark, tap song beats'],
+      ['X  or  K', 'Silent sniff, tap song beats'],
       ['DOWN + X', 'Dig for buried cheese']
     ];
     const RIGHT = [

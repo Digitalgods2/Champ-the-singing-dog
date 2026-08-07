@@ -157,7 +157,7 @@ character art does.
 | **J** | **Auto-aim gas** — turns Champ around so the cloud lands in the nearest enemy's face |
 | **V or L** | **Jet blast** — needs red cheddar |
 | **Down + V** | **Rocket jump** — fire straight down and launch |
-| X or K | Sniff / bark — reveals fake cheese and lying signs, breaks distractions. Also taps the beat during songs. |
+| X or K | Silent sniff — reveals fake cheese and lying signs, breaks distractions. Also taps the beat during songs. |
 | Down + X | Dig for buried cheese |
 | Enter | Start / pause |
 | C or 5 | Insert coin |
@@ -174,7 +174,7 @@ character art does.
 To exit completely, close the browser tab.
 
 Gamepads are supported: d-pad or left stick to move, A jump, X gas, RB jet,
-B/Y sniff-bark, Start, Select for coin, LB help.
+B/Y sniff, Start, Select for coin, LB help.
 
 ---
 
@@ -193,7 +193,7 @@ been *resolved* — collected, stolen away, or destroyed.
 | Golden cheese | 2,500 | **Super Sniffer Mode**, **rainbow** gas ×2, big song |
 | **Red cheddar** | **1,500** | **3 jet blasts** — the fuel for the jet |
 | Legendary moon cheese | 5,000 | End of Stage 8 |
-| Fake cheese | −100 | Not cheese. Bark to expose it first. |
+| Fake cheese | −100 | Not cheese. Sniff to expose it first. |
 
 Collecting several pieces within two seconds builds a **cheese chain**
 multiplier up to ×8.
@@ -308,7 +308,9 @@ speed up as the stage timer runs down — something a fixed audio file cannot do
 ## Squirrels
 
 Every attack is telegraphed (a flashing `!` appears above the squirrel) and
-every trick is temporary or reversible.
+every trick is temporary or reversible. When multiple squirrels share the same
+platform tier, their obstacle jumps are staggered by a quarter-beat so they do
+not move in artificial lockstep.
 
 | Type | Score | Behaviour |
 |---|---|---|
