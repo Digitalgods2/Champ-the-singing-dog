@@ -620,3 +620,18 @@ The one exception is `assets/demo-theme.mp3`, the demo-mode music, which was
 supplied by the project owner. Everything else in `assets/` is generated. No characters, sprites, music,
 layouts, or mechanics are reproduced from any existing game. Nothing is fetched
 from the network at runtime.
+
+## License
+
+Champ: The Singing Dog is free and open source under the **MIT License**. The full text is in the [LICENSE](LICENSE) file.
+
+Copyright (c) 2026 Digital Gods
+
+In plain terms:
+
+- **You may** use, copy, change and share it, and include it in your own projects, including commercial ones, free of charge.
+- **You must** keep the copyright line above ("Copyright (c) 2026 Digital Gods") and the license text with every copy you share and in any project that includes all or a substantial part of this code.
+- **No warranty:** the software comes as is, and the authors are not liable for any problem it causes.
+- **One exception:** `assets/demo-theme.mp3`, the demo-mode music, is not covered by this license. It belongs to its owner and is included only so the game can play it.
+
+This summary is for convenience. If it differs from the [LICENSE](LICENSE) file, the LICENSE file is what applies.
