@@ -25,6 +25,41 @@ const SCHEME = 'champ';
 const START_URL = SCHEME + '://game/index.html';
 const SMOKE = process.argv.includes('--smoke-test');
 
+// Only hand http(s) URLs to the OS. file:, javascript:, smb: and friends can
+// launch local handlers or read disk, which is never what "open in the browser"
+// is supposed to do.
+const ALLOWED_EXTERNAL_PROTOCOLS = { 'http:': true, 'https:': true };
+
+function parseUrl(raw) {
+  if (typeof raw !== 'string' || !raw) return null;
+  try {
+    return new URL(raw);
+  } catch (err) {
+    return null;
+  }
+}
+
+function isAppUrl(raw) {
+  const parsed = parseUrl(raw);
+  return !!(parsed && parsed.protocol === SCHEME + ':');
+}
+
+function openExternalSafe(raw) {
+  const parsed = parseUrl(raw);
+  if (!parsed) {
+    console.error('[champ] blocked external URL (unparseable): ' + String(raw));
+    return;
+  }
+  if (!ALLOWED_EXTERNAL_PROTOCOLS[parsed.protocol] || !parsed.hostname) {
+    console.error('[champ] blocked external URL (' + parsed.protocol + '): ' + parsed.href);
+    return;
+  }
+  shell.openExternal(parsed.href).catch(function (err) {
+    console.error('[champ] failed to open external URL: ' + parsed.href +
+                  ' (' + (err && err.message ? err.message : err) + ')');
+  });
+}
+
 // Must run before app ready. `standard` gives us normal relative-URL
 // resolution; `supportFetchAPI` is what assets.js needs for its manifests.
 protocol.registerSchemesAsPrivileged([{
@@ -118,15 +153,22 @@ function createWindow() {
   });
 
   // Anything trying to open a new window or navigate away goes to the real
-  // browser instead -- this window only ever shows the game.
+  // browser instead -- this window only ever shows the game. Unsafe schemes
+  // are dropped rather than forwarded to shell.openExternal.
   win.webContents.setWindowOpenHandler(function (details) {
-    shell.openExternal(details.url);
+    openExternalSafe(details.url);
     return { action: 'deny' };
   });
   win.webContents.on('will-navigate', function (event, url) {
-    if (!url.startsWith(SCHEME + '://')) {
+    if (!isAppUrl(url)) {
       event.preventDefault();
-      shell.openExternal(url);
+      openExternalSafe(url);
+    }
+  });
+  win.webContents.on('will-redirect', function (event, url) {
+    if (!isAppUrl(url)) {
+      event.preventDefault();
+      openExternalSafe(url);
     }
   });
 
